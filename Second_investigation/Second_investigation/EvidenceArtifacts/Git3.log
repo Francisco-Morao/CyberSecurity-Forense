@@ -1,0 +1,46 @@
+2025-09-23 01:58:39.760 [info] [main] Log level: Info
+2025-09-23 01:58:39.760 [info] [main] Validating found git in: "git"
+2025-09-23 01:58:39.760 [info] [main] Using git "2.43.0" from "git"
+2025-09-23 01:58:39.760 [info] [Model][doInitialScan] Initial repository scan started
+2025-09-23 01:58:39.760 [info] > git rev-parse --show-toplevel [46ms]
+2025-09-23 01:58:39.760 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [24ms]
+2025-09-23 01:58:39.760 [info] [Model][openRepository] Opened repository (path): /home/johhnymusk/Documents/ZYRA
+2025-09-23 01:58:39.760 [info] [Model][openRepository] Opened repository (real path): /home/johhnymusk/Documents/ZYRA
+2025-09-23 01:58:39.760 [info] [Model][openRepository] Opened repository (kind): repository
+2025-09-23 01:58:39.760 [info] > git rev-parse --show-toplevel [170ms]
+2025-09-23 01:58:39.760 [info] > git config --get commit.template [197ms]
+2025-09-23 01:58:39.767 [info] > git rev-parse --show-toplevel [152ms]
+2025-09-23 01:58:39.773 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-09-23 01:58:39.840 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [81ms]
+2025-09-23 01:58:39.854 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/.git/refs/remotes/origin/main'
+2025-09-23 01:58:39.860 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-09-23 01:58:39.901 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2025-09-23 01:58:39.930 [info] > git status -z -uall [60ms]
+2025-09-23 01:58:40.079 [info] > git check-ignore -v -z --stdin [155ms]
+2025-09-23 01:58:40.079 [info] > git show --textconv :server.js [68ms]
+2025-09-23 01:58:40.087 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [118ms]
+2025-09-23 01:58:40.227 [info] > git config --get --local branch.main.vscode-merge-base [125ms]
+2025-09-23 01:58:40.260 [info] > git config --get commit.template [204ms]
+2025-09-23 01:58:40.260 [info] > git ls-files --stage -- server.js [226ms]
+2025-09-23 01:58:40.290 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [30ms]
+2025-09-23 01:58:40.428 [info] > git merge-base refs/heads/main refs/remotes/origin/main [103ms]
+2025-09-23 01:58:40.450 [info] > git cat-file -s 8b875b7de490077f8c847b39f5ed9820f46b8ad6 [164ms]
+2025-09-23 01:58:40.506 [info] > git diff --name-status -z --diff-filter=ADMR a928a020b16a6fa946189cd172edd8e7e12e4c3c...refs/remotes/origin/main [57ms]
+2025-09-23 01:58:40.508 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [81ms]
+2025-09-23 01:58:40.530 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/.git/refs/remotes/origin/main'
+2025-09-23 01:58:40.547 [info] > git rev-parse refs/remotes/origin/main [17ms]
+2025-09-23 01:58:40.582 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]
+2025-09-23 01:58:40.594 [info] > git status -z -uall [37ms]
+2025-09-23 01:58:40.664 [info] > git blame --root --incremental a928a020b16a6fa946189cd172edd8e7e12e4c3c -- server.js [11ms]
+2025-09-23 01:59:57.544 [info] > git config --get commit.template [4ms]
+2025-09-23 01:59:57.545 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-09-23 01:59:57.547 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/.git/refs/remotes/origin/main'
+2025-09-23 01:59:57.548 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-09-23 01:59:57.557 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-09-23 01:59:57.560 [info] > git status -z -uall [9ms]
+2025-09-23 02:00:19.555 [info] > git config --get commit.template [2ms]
+2025-09-23 02:00:19.563 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-09-23 02:00:19.567 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/.git/refs/remotes/origin/main'
+2025-09-23 02:00:19.569 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-09-23 02:00:19.594 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-09-23 02:00:19.595 [info] > git status -z -uall [22ms]

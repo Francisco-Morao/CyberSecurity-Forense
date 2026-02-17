@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
+  <head>
+    <meta charset="utf-8">
+<meta name="description" content="One of Linux&apos;s most appealing features is the ability to skillfully use a computer with nothing but commands entered into the keyboard&#x2014;and better yet, to be able to do that">
+<link rel="canonical" href="https://opensource.com/article/20/9/ssh">
+<link rel="image_src" href="https://opensource.com/sites/default/files/lead-images/lenovo-thinkpad-laptop-window-focus.png">
+<meta name="author" content="Seth Kenlon">
+<meta property="og:site_name" content="Opensource.com">
+<meta property="og:url" content="https://opensource.com/article/20/9/ssh">
+<meta property="og:title" content="A beginner&#x2019;s guide to SSH for remote connection on Linux">
+<meta property="og:description" content="One of Linux&apos;s most appealing features is the ability to skillfully use a computer with nothing but commands entered into the keyboard&#x2014;and better yet, to be able to do that">
+<meta property="og:image" content="https://opensource.com/sites/default/files/lead-images/lenovo-thinkpad-laptop-window-focus.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@opensourceway">
+<meta name="twitter:description" content="One of Linux&apos;s most appealing features is the ability to skillfully use a computer with nothing but commands entered into the keyboard&#x2014;and better yet, to be able to do that">
+<meta name="twitter:title" content="A beginner&#x2019;s guide to SSH for remote connection on Linux">
+<meta name="twitter:creator" content="@">
+<meta name="twitter:image" content="https://opensource.com/sites/default/files/lead-images/lenovo-thinkpad-laptop-window-focus.png">
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/themes/osdc/assets/img/favicons/favicon.ico" type="image/vnd.microsoft.icon">
+
+    <title>A beginner&#x2019;s guide to SSH for remote connection on Linux | Opensource.com</title>
+    <link rel="stylesheet" media="all" href="/sites/default/files/css/css_-1QpUaASMrWXjNK8cLxtZqhLgkZ48VBNSPx4DU0wAuQ.css?delta=0&amp;language=en&amp;theme=osdc&amp;include=eJxVj1FuAzEIRC9kr49UsZhmUbCxACfanr5us_nID3piRjMwVKRUmwNkG4uzcL978tODWtnBKaGA-_nBjdzhRp5QjUpXayD8Q0m9YrmJ7iAv_ot8Ecw41HKjgCRw6oyvyo76IDuLdkK9jEYCQTWj9qAe6cH09PI_t6Z1ylWD2trSPdmyl2eOY7bd53jfyL0umepH_S6K92tjwSiUg9ZjlhpVhvLNEmQbwgjW_o7qWq9SJzA8fgEU-3bN">
+<link rel="stylesheet" media="all" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_pwV-EcCwseDS_ZsbU4fuelxCUlfePETEO0FOdvVn9o8.css?delta=2&amp;language=en&amp;theme=osdc&amp;include=eJxVj1FuAzEIRC9kr49UsZhmUbCxACfanr5us_nID3piRjMwVKRUmwNkG4uzcL978tODWtnBKaGA-_nBjdzhRp5QjUpXayD8Q0m9YrmJ7iAv_ot8Ecw41HKjgCRw6oyvyo76IDuLdkK9jEYCQTWj9qAe6cH09PI_t6Z1ylWD2trSPdmyl2eOY7bd53jfyL0umepH_S6K92tjwSiUg9ZjlhpVhvLNEmQbwgjW_o7qWq9SJzA8fgEU-3bN">
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_VoFCR57K3bDFm1q6VI9lyC_QbA1Le-TwFIbKJmkXjKg.css?delta=3&amp;language=en&amp;theme=osdc&amp;include=eJxVj1FuAzEIRC9kr49UsZhmUbCxACfanr5us_nID3piRjMwVKRUmwNkG4uzcL978tODWtnBKaGA-_nBjdzhRp5QjUpXayD8Q0m9YrmJ7iAv_ot8Ecw41HKjgCRw6oyvyo76IDuLdkK9jEYCQTWj9qAe6cH09PI_t6Z1ylWD2trSPdmyl2eOY7bd53jfyL0umepH_S6K92tjwSiUg9ZjlhpVhvLNEmQbwgjW_o7qWq9SJzA8fgEU-3bN">
+<link rel="stylesheet" media="all" href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" media="all" href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_DWwKKqwTxu5wjnuMcrlcqfg-TwUa62Ysc7M8g6opYd0.css?delta=6&amp;language=en&amp;theme=osdc&amp;include=eJxVj1FuAzEIRC9kr49UsZhmUbCxACfanr5us_nID3piRjMwVKRUmwNkG4uzcL978tODWtnBKaGA-_nBjdzhRp5QjUpXayD8Q0m9YrmJ7iAv_ot8Ecw41HKjgCRw6oyvyo76IDuLdkK9jEYCQTWj9qAe6cH09PI_t6Z1ylWD2trSPdmyl2eOY7bd53jfyL0umepH_S6K92tjwSiUg9ZjlhpVhvLNEmQbwgjW_o7qWq9SJzA8fgEU-3bN">
+
+    <script src="/libraries/chapeaux--cpx-reporter/cpx-reporter.js?v=0.12.0" type="module"></script>
+<script src="https://www.redhat.com/ma/dpal.js"></script>
+
+    <script async data-debug data-domain="redhat2.com" id="trustarc" src="https://static.redhat.com/libs/redhat/marketing/latest/trustarc/trustarc.js" type="text/javascript"></script>
+
+    <script type="module" src="/themes/osdc/node_modules/@patternfly/pfe-modal/dist/pfe-modal.min.js"></script>
+  </head>
+  <body class="path-node page-node-type-article">
+        <a href="#main-content" class="focusable skip-link">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div class="layout-container">
+
+  <header>
+      <div class="region region-messages">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+
+    
+<div class="region-top-bar">
+  <div class="region wrapper region-user-menu">
+    <div class="hamburger__container">
+        <div class="hamburger">
+            <button id="mobnav-btn" aria-label="Toggle main menu" class="button--plain toggle-menu"></button>
+            <div class="bar"></div>
+        </div>
+    </div>
+
+    <a href="https://www.redhat.com/en?intcmp=701600000011l7VAAQ" target="_blank" class="flex-center support-logo">
+        <img alt="Supported by Red Hat" src="/themes/osdc/assets/img/l_supported-by-redhat-white.svg" title="Supported by Red Hat" width="125" height="56" class="support-logo__image">
+    </a>
+
+    <button id="toggle-search" aria-label="Toggle Search" class="button--plain toggle-search">
+        <i class="icon-search"></i>
+    </button>
+    <nav role="navigation" aria-labelledby="block-useraccountmenu-menu" id="block-useraccountmenu" class="block block-menu navigation menu--account">
+            
+  <h2 class="visually-hidden" id="block-useraccountmenu-menu">User account menu</h2>
+  
+
+        
+    
+                    <ul class="account">
+    
+                            <li class="log-in account__item">
+        <a href="/user/login?current=/article/20/9/ssh" class="account__link" data-drupal-link-system-path="user/login">Log in</a>
+                </li>
+                            <li class="rss account__item">
+        <a href="/feed" title="RSS" class="account__link" data-drupal-link-system-path="rss.xml">RSS</a>
+                </li>
+            </ul>
+    
+
+
+  </nav>
+
+  </div>
+</div>
+
+      <div class="region region-header">
+    <div id="block-osdc-branding" class="block block-system block-system-branding-block">
+  
+    
+    <div class="branding">
+          <a href="/" rel="home" aria-label="Opensource.com" class="branding__logo">
+        <img src="/themes/osdc/logo.svg" alt="Home">
+      </a>
+        <a href="https://www.redhat.com/en?intcmp=701600000011l7VAAQ" target="_blank" class="branding__supported-by">
+      <img src="/themes/osdc/assets/img/l_supported-by-redhat-white.svg" width="125" height="56" class="branding__supported-by__image" alt="Supported by Red Hat">
+    </a>
+  </div>
+  <div class="branding__slogan"></div>
+</div>
+
+  </div>
+
+  </header>
+
+    <div class="region region-main-nav">
+    <nav role="navigation" aria-labelledby="block-mainnavigation-menu" id="block-mainnavigation" class="block block-menu navigation menu--main">
+            
+  <h2 class="visually-hidden" id="block-mainnavigation-menu">Main navigation</h2>
+  
+
+        
+    
+                    <ul class="main" id="main-menu">
+    
+                            <li class="main__item">
+        <a href="/" class="main__link" data-drupal-link-system-path="&lt;front&gt;">Articles</a>
+                </li>
+                            <li class="main__item is-expanded">
+        <a href="/resources" class="main__link" data-drupal-link-system-path="node/17752">Resources</a>
+                        
+                    <ul class="main__submenu">
+    
+                            <li class="main__item is-expanded">
+        <a href="/resources/what-open-source" class="main__link" data-drupal-link-system-path="node/17753">What is open source?</a>
+                        
+                    <ul class="main__submenu">
+    
+                            <li class="main__item">
+        <a href="/open-source-way" class="main__link" data-drupal-link-system-path="node/17730">The open source way</a>
+                </li>
+            </ul>
+    
+                </li>
+                            <li class="main__item">
+        <a href="/resources/projects-and-applications" class="main__link" data-drupal-link-system-path="node/17760">Projects and applications</a>
+                </li>
+                            <li class="main__item">
+        <a href="/resources/organizations" class="main__link" data-drupal-link-system-path="node/17763">Organizations</a>
+                </li>
+                            <li class="main__item is-expanded">
+        <a href="/alternatives" class="main__link" data-drupal-link-system-path="node/30871">Open source alternatives</a>
+                        
+                    <ul class="main__submenu">
+    
+                            <li class="main__item">
+        <a href="/alternatives/adobe-acrobat" class="main__link" data-drupal-link-system-path="node/29486">Alternatives to Acrobat</a>
+                </li>
+                            <li class="main__item">
+        <a href="/alternatives/autocad" class="main__link" data-drupal-link-system-path="node/29001">Alternatives to AutoCAD</a>
+                </li>
+                            <li class="main__item">
+        <a href="/alternatives/dreamweaver" class="main__link" data-drupal-link-system-path="node/27646">Alternatives to Dreamweaver</a>
+                </li>
+                            <li class="main__item">
+        <a href="/alternatives/gmail" class="main__link" data-drupal-link-system-path="node/22941">Alternatives to Gmail</a>
+                </li>
+                            <li class="main__item">
+        <a href="/alternatives/matlab" class="main__link" data-drupal-link-system-path="node/29276">Alternatives to MATLAB</a>
+                </li>
+                            <li class="main__item">
+        <a href="/alternatives/minecraft" class="main__link" data-drupal-link-system-path="node/22786">Alternatives to Minecraft</a>
+                </li>
+                            <li class="main__item">
+        <a href="/alternatives/google-photos" class="main__link" data-drupal-link-system-path="node/27211">Alternatives to Google Photos</a>
+                </li>
+                            <li class="main__item">
+        <a href="/life/12/6/design-without-debt-five-tools-for-designers" class="main__link" data-drupal-link-system-path="node/16365">Alternatives to Photoshop</a>
+                </li>
+                            <li class="main__item">
+        <a href="/alternatives/skype" class="main__link" data-drupal-link-system-path="node/45576">Alternatives to Skype</a>
+                </li>
+                            <li class="main__item">
+        <a href="/alternatives/slack" class="main__link" data-drupal-link-system-path="node/23286">Alternatives to Slack</a>
+                </li>
+                            <li class="main__item">
+        <a href="/alternatives/trello" class="main__link" data-drupal-link-system-path="node/22546">Alternatives to Trello</a>
+                </li>
+                            <li class="main__item">
+        <a href="/alternatives" class="main__link" data-drupal-link-system-path="node/30871">More...</a>
+                </li>
+            </ul>
+    
+                </li>
+                            <li class="main__item">
+        <a href="/resources/linux" class="main__link" data-drupal-link-system-path="node/19796">Linux</a>
+                </li>
+            </ul>
+    
+                </li>
+                            <li class="main__item">
+        <a href="/downloads" class="main__link" data-drupal-link-system-path="downloads">Downloads</a>
+                </li>
+                            <li class="main__item">
+        <a href="/faq" class="main__link" data-drupal-link-system-path="node/62466">Frequently Asked Questions</a>
+                </li>
+            </ul>
+    
+
+
+  </nav>
+<div class="views-exposed-form block block-views block-views-exposed-filter-blockacquia-search-page" data-drupal-selector="views-exposed-form-acquia-search-page" id="block-exposedformacquia-searchpage">
+  
+    
+      <form action="/site-search" method="get" id="views-exposed-form-acquia-search-page" accept-charset="UTF-8">
+  <div class="form--inline clearfix">
+  <div class="js-form-item form-item js-form-type-textfield form-type-textfield js-form-item-search form-item-search">
+      <label for="edit-search">Search</label>
+        <input placeholder="Search" data-drupal-selector="edit-search" type="text" id="edit-search" name="search" value size="30" maxlength="128" class="form-text">
+
+        </div>
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions--12"><input data-drupal-selector="edit-submit-acquia-search" type="submit" id="edit-submit-acquia-search" value="Go" class="button js-form-submit form-submit">
+</div>
+
+</div>
+
+</form>
+
+  </div>
+
+
+  </div>
+
+
+  <main>
+    <a id="main-content" tabindex="-1"></a>
+    <div class="wrapper wrapper--870">
+        <div class="region region-content">
+    <div id="block-osdc-page-title" class="block block-core block-page-title-block">
+  
+    
+      
+  <h1 class="published page-title">
+    <span class="field field--name-title field--type-string field--label-hidden">A beginner&#x2019;s guide to SSH for remote connection on Linux</span>
+
+      </h1>
+
+
+  </div>
+<div id="block-mainpagecontent" class="block block-system block-system-main-block">
+  
+    
+      
+<article class="node node--type-article node--promoted node--view-mode-full">
+
+  
+  <div class="article__subhead">Establish connections with remote computers using secure shell.</div>
+
+      <footer class="author__meta">
+      <div class="author__submitted">
+        <div class="author__list">
+          By 
+<article class="profile">
+            <a href="/users/seth" hreflang="en">Seth Kenlon</a>
+      <span class="user-attributes">(Team, Red Hat)</span>
+
+</article>
+ 
+        </div>
+        <div class="author__meta-date-container">
+                    <span class="author__meta-date">September 7, 2020</span>          <span class="author__date-pipe">|</span>
+          <a href="#comments"><span class="author__comment-count">10 Comments </span></a>
+          <span class="author__date-pipe">|</span>
+          <pfe-readtime class="pf-global--FontSize--lg" for="#article_content" hidden>%t min read</pfe-readtime>
+
+        </div>
+      </div>
+    </footer>
+    <div id="article_content" class="author__content">
+
+      <div class="layout layout--onecol">
+    <div class="layout__region layout__region--content">
+      <div class="block block-layout-builder block-extra-field-blocknodearticlerate-rate-widget">
+  
+    
+      <div class="rate-widget thumbsup"><form class="node-article-63791-updown-rate-widget-0 vote-form" id="rate-widget-base-form" data-drupal-selector="node-article-63791-updown-rate-widget-0" action="/article/20/9/ssh" method="post" accept-charset="UTF-8">
+    <div class="rate-widget-thumbs-up">
+    <div class="thumbsup-rating-wrapper rate-disabled" can-edit="false"><div class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled">
+  <label class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled rating-label thumbsup-rating-label thumbsup-rating-label-up vote-pending rate-thumbs-up-btn-up"><input twig-suggestion="rating-input" class="rating-input thumbsup-rating-input form-radio" data-drupal-selector="edit-value-1" disabled="disabled" type="radio" id="edit-value-1" name="value" value="1">
+</label>
+  </div>
+</div><input data-drupal-selector="form-ryc588uigffyhjmdrdldw0eavmmnn0-hy0z9xrunnys" type="hidden" name="form_build_id" value="form-ryC588uIGfFyhjmDrdldw0eAVMmnn0-hy0z9XRuNNys">
+<input data-drupal-selector="edit-node-article-63791-updown-rate-widget-0" type="hidden" name="form_id" value="node_article_63791_updown_rate_widget_0">
+<input class="thumbsup-rating-submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--2" name="op" value="Save">
+<div class="vote-result js-form-wrapper form-wrapper" data-drupal-selector="edit-result" id="edit-result"><div class="rate-widget-thumbs-up rate-score">
+            139 readers like this.    </div>
+</div>
+
+    <div class="rate-score"></div>
+  </div>
+
+
+</form>
+</div>
+
+  </div>
+<div class="block block-layout-builder block-extra-field-blocknodearticlecontent-moderation-control">
+  
+    
+      
+  </div>
+
+    </div>
+  </div>
+  <div class="layout layout--onecol">
+    <div class="layout__region layout__region--content">
+      <div class="block block-layout-builder block-field-blocknodearticlefield-lead-image">
+  
+    
+      
+            <div class="field field--name-field-lead-image field--type-entity-reference field--label-hidden field__item"><article class="media media--type-image media--view-mode-caption">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/lead-images/lenovo-thinkpad-laptop-window-focus.png" width="1000" height="560" alt="woman on laptop sitting at the window" title="young woman working on a laptop">
+
+</div>
+      
+   <div class="field field--name-field-caption field--type-text-long field--label-hidden caption field__item"><span class="caption__byline">Image by: </span><p>CC BY 3.0 US Mapbox Uncharted ERG</p>
+</div>
+
+  </article>
+</div>
+      
+  </div>
+<div class="block block-layout-builder block-field-blocknodearticlebody">
+  
+    
+      
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><p>One of Linux&apos;s most appealing features is the ability to skillfully use a computer with nothing but commands entered into the keyboard&#x2014;and better yet, to be able to do that on computers anywhere in the world. Thanks to OpenSSH, <a href="/article/19/7/what-posix-richard-stallman-explains">POSIX</a> users can open a secure shell on any computer they have permission to access and use it from a remote location. It&apos;s a daily task for many Linux users, but it can be confusing for someone who has yet to try it. This article explains how to configure two computers for secure shell (SSH) connections, and how to securely connect from one to the other without a password.</p>
+<h2 id="terminology">Terminology</h2>
+<p>When discussing more than one computer, it can be confusing to identify one from the other. The IT community has well-established terms to help clarify descriptions of the process of networking computers together.</p>
+<ul>
+<li><strong>Service:</strong> A service is software that runs in the background so it can be used by computers other than the one it&apos;s installed on. For instance, a web server hosts a web-sharing <em>service</em>. The term implies (but does not insist) that it&apos;s software without a graphical interface.</li>
+<li><strong>Host:</strong> A host is any computer. In IT, computers are called a <em>host</em> because technically any computer can host an application that&apos;s useful to some other computer. You might not think of your laptop as a &quot;host,&quot; but you&apos;re likely running some service that&apos;s useful to you, your mobile, or some other computer.</li>
+<li><strong>Local:</strong> The local computer is the one you or some software is using. Every computer refers to itself as <code>localhost</code>, for example.</li>
+<li><strong>Remote:</strong> A remote computer is one you&apos;re not physically in front of nor physically using. It&apos;s a computer in a <em>remote</em> location.</li>
+</ul>
+<p>Now that the terminology is settled, you can begin.</p>
+<h2 id="activate-ssh-on-each-host">Activate SSH on each host</h2>
+<p>For two computers to be connected over SSH, each host must have SSH installed. SSH has two components: the command you use on your local machine to start a connection, and a <em>server</em> to accept incoming connection requests. Some computers come with one or both parts of SSH already installed. The commands vary, depending on your system, to verify whether you have both the command and the server installed, so the easiest method is to look for the relevant configuration files:</p>
+<pre><code class="language-bash">&#x24; file /etc/ssh/ssh_config
+/etc/ssh/ssh_config: ASCII text</code></pre><p>Should this return a <code>No such file or directory</code> error, then you don&apos;t have the SSH command installed.</p>
+<p>Do a similar check for the SSH service (note the <code>d</code> in the filename):</p>
+<pre><code class="language-bash">&#x24; file /etc/ssh/sshd_config
+/etc/ssh/sshd_config: ASCII text</code></pre><p>Install one or the other, as needed:</p>
+<pre><code class="language-bash">&#x24; sudo dnf install openssh-clients openssh-server</code></pre><p>On the remote computer, enable the SSH service with systemd:</p>
+<pre><code class="language-bash">&#x24; sudo systemctl enable --now sshd</code></pre><p>Alternately, you can enable the SSH service from within <strong>System Settings</strong> on GNOME or <strong>System Preferences</strong> on macOS. On the GNOME desktop, it&apos;s located in the <strong>Sharing</strong> panel:</p>
+<p></p><article class="align-center media media--type-image media--view-mode-full" title="Activate SSH in GNOME System Settings">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="https://opensource.com/sites/default/files/uploads/gnome-activate-remote-login.png" width="675" height="422" alt="Activate SSH in GNOME System Settings" title="Activate SSH in GNOME System Settings">
+
+</div>
+      
+   <div class="field field--name-field-caption field--type-text-long field--label-hidden caption field__item"><span class="caption__byline">Image by: </span><p class="rtecenter"><sup>(Seth Kenlon, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="ugc">CC BY-SA 4.0</a>)</sup></p>
+</div>
+
+  </article>
+
+<h2 id="start-a-secure-shell">Start a secure shell</h2>
+<p>
+</p><div class="embedded-callout-menu callout-float-right">
+<div class="view view-related-content-callout view-id-related_content_callout view-display-id-default">
+<div class="view-header">
+<p>More Linux resources</p>
+</div>
+<div class="view-content">
+<div class="item-list">
+<ul>
+<li><a href="https://developers.redhat.com/cheat-sheets/linux-commands-cheat-sheet/?intcmp=70160000000h1jYAAQ&amp;utm_source=intcallout&amp;utm_campaign=linuxcontent">Linux commands cheat sheet</a></li>
+<li><a href="https://developers.redhat.com/cheat-sheets/advanced-linux-commands/?intcmp=70160000000h1jYAAQ&amp;utm_source=intcallout&amp;utm_campaign=linuxcontent">Advanced Linux commands cheat sheet</a></li>
+<li><a href="https://www.redhat.com/en/services/training/rh024-red-hat-linux-technical-overview?intcmp=70160000000h1jYAAQ&amp;utm_source=intcallout&amp;utm_campaign=linuxcontent">Free online course: RHEL Technical Overview</a></li>
+<li><a href="/downloads/cheat-sheet-networking?intcmp=70160000000h1jYAAQ&amp;utm_source=intcallout&amp;utm_campaign=linuxcontent">Linux networking cheat sheet</a></li>
+<li><a href="/downloads/cheat-sheet-selinux?intcmp=70160000000h1jYAAQ&amp;utm_source=intcallout&amp;utm_campaign=linuxcontent">SELinux cheat sheet</a></li>
+<li><a href="/downloads/linux-common-commands-cheat-sheet?intcmp=70160000000h1jYAAQ&amp;utm_source=intcallout&amp;utm_campaign=linuxcontent">Linux common commands cheat sheet</a></li>
+<li><a href="/resources/what-are-linux-containers?intcmp=70160000000h1jYAAQ&amp;utm_source=intcallout&amp;utm_campaign=linuxcontent">What are Linux containers?</a></li>
+<li><a href="/tags/linux?intcmp=70160000000h1jYAAQ&amp;utm_source=intcallout&amp;utm_campaign=linuxcontent">Our latest Linux articles</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p>Now that you&apos;ve installed and enabled SSH on the remote computer, you can try logging in with a password as a test. To access the remote computer, you must have a user account and a password.</p>
+<p>Your remote user doesn&apos;t have to be the same as your local user. You can log in as any user on the remote machine as long as you have that user&apos;s password. For instance, I&apos;m <code>sethkenlon</code> on my work computer, but I&apos;m <code>seth</code> on my personal computer. If I&apos;m on my personal computer (making it my current local machine) and I want to SSH into my work computer, I can do that by identifying myself as <code>sethkenlon</code> and using my work password.</p>
+<p>To SSH into the remote computer, you must know its internet protocol (IP) address or its resolvable hostname. To find the remote machine&apos;s IP address, use the <code>ip</code> command (on the remote computer):</p>
+<pre><code class="language-bash">&#x24; ip addr show | grep &quot;inet &quot;
+inet 127.0.0.1/8 scope host lo
+inet 10.1.1.5/27 brd 10.1.1.31 [...]</code></pre><p>If the remote computer doesn&apos;t have the <code>ip</code> command, try <code>ifconfig</code> instead (or even <code>ipconfig</code> on Windows).</p>
+<p>The address 127.0.0.1 is a special one and is, in fact, the address of <code>localhost</code>. It&apos;s a &quot;loopback&quot; address, which your system uses to reach itself. That&apos;s not useful when logging into a remote machine, so in this example, the remote computer&apos;s correct IP address is 10.1.1.5. In real life, I would know that because my local network uses the 10.1.1.0 subnet. If the remote computer is on a different network, then the IP address could be nearly anything (never 127.0.0.1, though), and some special routing is probably necessary to reach it through various firewalls. Assume your remote computer is on the same network, but if you&apos;re interested in reaching computers more remote than your own network, <a href="/article/20/8/open-ports-your-firewall">read my article about opening ports in your firewall</a>.</p>
+<p>If you can ping the remote machine by its IP address <em>or</em> its hostname, and have a login account on it, then you can SSH into it:</p>
+<pre><code class="language-bash">&#x24; ping -c1 10.1.1.5
+PING 10.1.1.5 (10.1.1.5) 56(84) bytes of data.
+64 bytes from 10.1.1.5: icmp_seq=1 ttl=64 time=4.66 ms
+&#x24; ping -c1 akiton.local
+PING 10.1.1.5 (10.1.1.5) 56(84) bytes of data.</code></pre><p>That&apos;s a success. Now use SSH to log in:</p>
+<pre><code class="language-bash">&#x24; whoami
+seth
+&#x24; ssh sethkenlon@10.1.1.5
+bash&#x24; whoami
+sethkenlon</code></pre><p>The test login works, so now you&apos;re ready to activate passwordless login.</p>
+<h2 id="create-an-ssh-key">Create an SSH key</h2>
+<p>To log in securely to another computer without a password, you must have an SSH key. You may already have an SSH key, but it doesn&apos;t hurt to create a new one. An SSH key begins its life on your local machine. It consists of two components: a private key, which you never share with anyone or anything, and a public one, which you copy onto any remote machine you want to have passwordless access to.</p>
+<p>Some people create one SSH key and use it for everything from remote logins to GitLab authentication. However, I use different keys for different groups of tasks. For instance, I use one key at home to authenticate to local machines, a different key to authenticate to web servers I maintain, a separate one for Git hosts, another for Git repositories I host, and so on. In this example, I&apos;ll create a unique key&#xa0;to use on computers within my local area network.</p>
+<p>To create a new SSH key, use the <code>ssh-keygen</code> command:</p>
+<pre><code class="language-bash">&#x24; ssh-keygen -t ed25519 -f ~/.ssh/lan</code></pre><p>The <code>-t</code> option stands for <em>type</em> and ensures that the encryption used for the key is higher than the default. The <code>-f</code> option stands for <em>file</em> and sets the key&apos;s file name and location. You&apos;ll be prompted to create a password for your SSH key. You should create a password for the key. This means you&apos;ll have to enter a password when using the key, but that password remains local and isn&apos;t transmitted across the network. After running this command, you&apos;re left with an SSH private key called <code>lan</code> and an SSH public key called <code>lan.pub</code>.</p>
+<p>To get the public key over to your remote machine, use the <code>ssh-copy-id</code>. For this to work, you must verify that you have SSH access to the remote machine. If you can&apos;t log into the remote host with a password, you can&apos;t set up passwordless login either:</p>
+<pre><code class="language-bash">&#x24; ssh-copy-id -i ~/.ssh/lan.pub sethkenlon@10.1.1.5</code></pre><p>During this process, you&apos;ll be prompted for your login password on the remote host.</p>
+<p>Upon success, try logging in again, but this time using the <code>-i</code> option to point the SSH command to the appropriate key (<code>lan</code>, in this example):</p>
+<pre><code class="language-bash">&#x24; ssh -i ~/.ssh/lan sethkenlon@10.1.1.5
+bash&#x24; whoami
+sethkenlon</code></pre><p>Repeat this process for all computers on your network, and you&apos;ll be able to wander through each host without ever thinking about passwords again. In fact, once you have passwordless authentication set up, you can edit the <code>/etc/ssh/sshd_config</code> file to disallow password authentication. This prevents anyone from using SSH to authenticate to a computer unless they have your private key. To do this, open <code>/etc/ssh/sshd_config</code> in a text editor with <code>sudo</code> permissions and search for the string <code>PasswordAuthentication</code>. Change the default line to this:</p>
+<pre><code class="language-bash">PasswordAuthentication no</code></pre><p>Save it and restart the SSH server (or just reboot):</p>
+<pre><code class="language-bash">&#x24; sudo systemctl restart sshd &amp;&amp; echo &quot;OK&quot;
+OK
+&#x24;</code></pre><h2 id="using-ssh-every-day">Using SSH every day</h2>
+<p>OpenSSH changes your view of computing. No longer are you bound to just the computer in front of you. With SSH, you have access to any computer in your house, or servers you have accounts on, and even mobile and Internet of Things devices. Unlocking the power of SSH also unlocks the power of the Linux terminal. If you&apos;re not using SSH every day, start now. Get comfortable with it, collect some keys, live more securely, and expand your world.</p>
+</div>
+      
+  </div>
+<div class="block block-layout-builder block-field-blocknodearticlefield-listicle-title">
+  
+    
+      
+            <div class="field field--name-field-listicle-title field--type-string field--label-hidden field__item">What to read next</div>
+      
+  </div>
+<div class="block block-layout-builder block-field-blocknodearticlefield-listicles">
+  
+    
+      
+      <div class="field field--name-field-listicles field--type-entity-reference field--label-hidden field__items">
+              <div class="field__item"><article class="teaser">
+  <figure>
+            <div class="field field--name-field-lead-image field--type-entity-reference field--label-hidden field__item">       <a href="/article/20/9/firewall" hreflang="und"><img loading="lazy" src="/sites/default/files/styles/article_teaser/public/lead-images/traffic-light-go.png?itok=nsecAUhF" width="360" height="202" alt="Testing certificate chains with a 34-line Go program" title="Testing certificate chains with a 34-line Go program" class="image-style-article-teaser">
+
+</a>
+   </div>
+      </figure>
+  <div class="teaser__content">
+    
+          <h2>
+        <a href="/article/20/9/firewall" rel="bookmark"><span class="field field--name-title field--type-string field--label-hidden">Open ports and route traffic through your firewall</span>
+</a>
+      </h2>
+        
+          
+            <div class="clearfix text-formatted field field--name-field-article-subhead field--type-text-long field--label-hidden field__item">  <p>Safely and securely give outside parties access to your network.</p>
+
+
+</div>
+      
+              <footer>
+                <div class="teaser__author">
+          
+<div class="user__item">
+  <pfe-avatar name="Seth Kenlon" shape="circle" pattern="squares" src="/sites/default/files/pictures/seth_headshot-lawrence_0.jpg" pfelement class="PFElement"></pfe-avatar>
+  <div class="user__name">
+            <a href="/users/seth" hreflang="en">Seth Kenlon</a>
+      </div>
+  <span class="user__attributes"><span class="user-attributes">(Team, Red Hat)</span>
+</span>
+</div>
+
+        </div>
+                <span class="teaser__date">September 2, 2020</span>
+      </footer>
+      </div>
+</article>
+
+
+
+
+</div>
+              <div class="field__item"><article class="teaser">
+  <figure>
+            <div class="field field--name-field-lead-image field--type-entity-reference field--label-hidden field__item">       <a href="/article/20/2/ssh-tools" hreflang="und"><img loading="lazy" src="/sites/default/files/styles/article_teaser/public/lead-images/osdc_BUS_Apple_520.png?itok=Z1Fs3xlF" width="360" height="202" alt="gadgets" title="How do you personalize your gadgets?" class="image-style-article-teaser">
+
+</a>
+   </div>
+      </figure>
+  <div class="teaser__content">
+    
+          <h2>
+        <a href="/article/20/2/ssh-tools" rel="bookmark"><span class="field field--name-title field--type-string field--label-hidden">Tools for SSH key management</span>
+</a>
+      </h2>
+        
+          
+            <div class="clearfix text-formatted field field--name-field-article-subhead field--type-text-long field--label-hidden field__item">  <p>Time-saving shortcuts for a commonly used open source tool.</p>
+
+
+</div>
+      
+              <footer>
+                <div class="teaser__author">
+          
+<div class="user__item">
+  <pfe-avatar name="Ben Nuttall" shape="circle" pattern="squares" src="/sites/default/files/firstbuild-cropped.jpg" pfelement class="PFElement"></pfe-avatar>
+  <div class="user__name">
+            <a href="/users/bennuttall" hreflang="en">Ben Nuttall</a>
+      </div>
+  <span class="user__attributes"><span class="user-attributes">(Alumni)</span>
+</span>
+</div>
+
+        </div>
+                <span class="teaser__date">February 20, 2020</span>
+      </footer>
+      </div>
+</article>
+
+
+
+
+</div>
+              <div class="field__item"><article class="teaser">
+  <figure>
+            <div class="field field--name-field-lead-image field--type-entity-reference field--label-hidden field__item">       <a href="/article/20/2/firewall-cheat-sheet" hreflang="und"><img loading="lazy" src="/sites/default/files/styles/article_teaser/public/lead-images/coverimage_cheat_sheet.png?itok=ys0CtW9Q" width="360" height="202" alt="Blender Hotkey Cheat Sheet" title="Blender Hotkey Cheat Sheet" class="image-style-article-teaser">
+
+</a>
+   </div>
+      </figure>
+  <div class="teaser__content">
+    
+          <h2>
+        <a href="/article/20/2/firewall-cheat-sheet" rel="bookmark"><span class="field field--name-title field--type-string field--label-hidden">Getting started with Linux firewalls</span>
+</a>
+      </h2>
+        
+          
+            <div class="clearfix text-formatted field field--name-field-article-subhead field--type-text-long field--label-hidden field__item">  <p>A firewall is your computer&apos;s first line of defense against network intrusion. Download our cheat sheet to make sure you&apos;re secure.</p>
+
+
+</div>
+      
+              <footer>
+                <div class="teaser__author">
+          
+<div class="user__item">
+  <pfe-avatar name="Seth Kenlon" shape="circle" pattern="squares" src="/sites/default/files/pictures/seth_headshot-lawrence_0.jpg" pfelement class="PFElement"></pfe-avatar>
+  <div class="user__name">
+            <a href="/users/seth" hreflang="en">Seth Kenlon</a>
+      </div>
+  <span class="user__attributes"><span class="user-attributes">(Team, Red Hat)</span>
+</span>
+</div>
+
+        </div>
+                <span class="teaser__date">February 28, 2020</span>
+      </footer>
+      </div>
+</article>
+
+
+
+
+</div>
+          </div>
+  
+  </div>
+<div class="block block-layout-builder block-field-blocknodearticlefield-tags">
+  
+    
+      
+  <div class="field field--name-field-tags field--type-entity-reference field--label-inline clearfix">
+    <div class="field__label">Tags</div>
+          <div class="field__items">
+              <div class="field__item"><a href="/tags/linux" hreflang="en">Linux</a></div>
+              </div>
+      </div>
+
+  </div>
+<div class="views-element-container author-block block block-views block-views-blockauthor-info-author-info">
+  <div class="author-block__wrapper">
+  
+    
+      <div><div class="view view-author-info view-id-author_info view-display-id-author_info js-view-dom-id-73761344c7fffb23012e0a7996d156853867eac86a8a3abcd9e52bb951ddd494">
+  
+    
+      
+      <div class="view-content">
+          <div class="views-row"><div class="views-field views-field-field-display-name"><div class="field-content"><a href="/users/seth" hreflang="en">Seth Kenlon</a></div></div><div class="views-field views-field-field-user-picture"><div class="field-content"><article class="media media--type-image media--view-mode-_50x150">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/150x150/public/pictures/seth_headshot-lawrence_0.jpg?itok=jZUHBHx4" width="150" height="150" alt="Seth Kenlon" class="image-style-_50x150">
+
+
+</div>
+      
+  </article>
+</div></div><div class="views-field views-field-field-user-about"><span class="field-content">Seth Kenlon is a UNIX geek, free culture advocate, independent multimedia artist, and D&amp;D nerd. He has worked in the film and computing industry, often at the same time.</span></div><div class="views-field views-field-nothing"><span class="field-content"><a href="/users/seth">More about me</a></span></div></div>
+
+    </div>
+  
+      
+          </div>
+</div>
+
+    </div>
+</div>
+
+
+<div class="views-element-container author-block block block-views block-views-blockauthor-info-block-1">
+  <div class="author-block__wrapper plain">
+  
+    
+      <div><div class="view view-author-info view-id-author_info view-display-id-block_1 js-view-dom-id-64e535e45931f52ca3955eccbc8a378ea400f1e342b03035c8db276b58a4ac3b">
+  
+    
+      
+  
+      
+          </div>
+</div>
+
+    </div>
+</div>
+
+
+<div class="block block-layout-builder block-field-blocknodearticlefield-comments">
+  
+    
+      <section id="comments" class="field field--name-field-comments field--type-comment field--label-hidden comment-wrapper">
+  
+
+  <div class="comments__count">
+          <h2>10 Comments</h2>
+        <div class="login">These comments are closed.</div>
+  </div>
+
+    
+<article data-comment-user-id="30666" id="comment-211646" class="comment js-comment">
+    <mark class="hidden" data-comment-timestamp="1599485123"></mark>
+
+  <footer class="comment__meta">
+    <article class="media media--type-image media--view-mode-byline">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/medium/public/osdc_default_avatar_1.png?itok=G0WcUo3c" width="100" height="100" alt="Avatar" title="Avatar" class="image-style-medium">
+
+
+</div>
+      
+  </article>
+
+    <div>
+      <div class="comment__submitted">
+        <a href="/users/greg-p">Greg Pittman</a> | September 7, 2020
+        <div class="rate-widget thumbsup"><form class="comment-content-211646-updown-rate-widget-0 vote-form" id="rate-widget-base-form--2" data-drupal-selector="comment-content-211646-updown-rate-widget-0" action="/article/20/9/ssh" method="post" accept-charset="UTF-8">
+    <div class="rate-widget-thumbs-up">
+    <div class="thumbsup-rating-wrapper rate-disabled" can-edit="false"><div class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled">
+  <label class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled rating-label thumbsup-rating-label thumbsup-rating-label-up vote-pending rate-thumbs-up-btn-up"><input twig-suggestion="rating-input" class="rating-input thumbsup-rating-input form-radio" data-drupal-selector="edit-value-1-2" disabled="disabled" type="radio" id="edit-value-1--2" name="value" value="1">
+</label>
+  </div>
+</div><input data-drupal-selector="form-dixkocxcwypegwqqvuebwu3a0qlrcatxonqfd8haoo0" type="hidden" name="form_build_id" value="form-dixkoCXcwypEGwQQvUEbWU3a0QlrcatxONQfD8HaOo0">
+<input data-drupal-selector="edit-comment-content-211646-updown-rate-widget-0" type="hidden" name="form_id" value="comment_content_211646_updown_rate_widget_0">
+<input class="thumbsup-rating-submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--4" name="op" value="Save">
+<div class="vote-result js-form-wrapper form-wrapper" data-drupal-selector="edit-result" id="edit-result--2"><div class="rate-widget-thumbs-up rate-score">
+            No readers like this yet.
+    </div>
+</div>
+
+    <div class="rate-score"></div>
+  </div>
+
+
+</form>
+</div>
+
+      </div>
+      <div class="content">
+        
+            <div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"><p>It&apos;s also worth looking at your ssh log files once you open any computer to remote ssh. You will see constant attempts to log into the system.</p>
+</div>
+      
+      </div>
+    </div>
+        
+  </footer>
+
+</article>
+
+
+<div class="indented">  
+<article data-comment-user-id="15261" id="comment-211726" class="comment js-comment by-node-author">
+    <mark class="hidden" data-comment-timestamp="1599592582"></mark>
+
+  <footer class="comment__meta">
+    <article class="media media--type-image media--view-mode-byline">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/medium/public/osdc_default_avatar_1.png?itok=G0WcUo3c" width="100" height="100" alt="Avatar" title="Avatar" class="image-style-medium">
+
+
+</div>
+      
+  </article>
+
+    <div>
+      <div class="comment__submitted">
+        <a href="/users/seth">Seth Kenlon</a> | September 8, 2020
+        <div class="rate-widget thumbsup"><form class="comment-content-211726-updown-rate-widget-0 vote-form" id="rate-widget-base-form--3" data-drupal-selector="comment-content-211726-updown-rate-widget-0" action="/article/20/9/ssh" method="post" accept-charset="UTF-8">
+    <div class="rate-widget-thumbs-up">
+    <div class="thumbsup-rating-wrapper rate-disabled" can-edit="false"><div class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled">
+  <label class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled rating-label thumbsup-rating-label thumbsup-rating-label-up vote-pending rate-thumbs-up-btn-up"><input twig-suggestion="rating-input" class="rating-input thumbsup-rating-input form-radio" data-drupal-selector="edit-value-1-3" disabled="disabled" type="radio" id="edit-value-1--3" name="value" value="1">
+</label>
+  </div>
+</div><input data-drupal-selector="form-wcnsix-oiijulkl9iv-pirm-3kbmallrbovefhwm6iw" type="hidden" name="form_build_id" value="form-WcnSiX-oIIjulkl9IV-PIRm_3kBmaLLRBOVEfhWM6Iw">
+<input data-drupal-selector="edit-comment-content-211726-updown-rate-widget-0" type="hidden" name="form_id" value="comment_content_211726_updown_rate_widget_0">
+<input class="thumbsup-rating-submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--6" name="op" value="Save">
+<div class="vote-result js-form-wrapper form-wrapper" data-drupal-selector="edit-result" id="edit-result--3"><div class="rate-widget-thumbs-up rate-score">
+            No readers like this yet.
+    </div>
+</div>
+
+    <div class="rate-score"></div>
+  </div>
+
+
+</form>
+</div>
+
+      </div>
+      <div class="content">
+        
+            <div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"><p>You&apos;re not wrong! It&apos;s kinda terrifying. Definitely cause to install and use Fail2ban.</p>
+<p><a href="/article/19/10/linux-server-security#fail2ban" rel="ugc">https://opensource.com/article/19/10/linux-server-security#fail2ban</a></p>
+</div>
+      
+      </div>
+    </div>
+              <p class="parent visually-hidden">In reply to <a href="#comment-211646" class="permalink" rel="bookmark" hreflang="und">It&apos;s also worth looking at</a> by <a title="View user profile." href="/users/greg-p" class="username">Greg P</a></p>
+    
+  </footer>
+
+</article>
+
+</div>  
+<article data-comment-user-id="0" id="comment-211651" class="comment js-comment by-anonymous">
+    <mark class="hidden" data-comment-timestamp="1599487884"></mark>
+
+  <footer class="comment__meta">
+    <article class="media media--type-image media--view-mode-byline">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/medium/public/osdc_default_avatar_1.png?itok=G0WcUo3c" width="100" height="100" alt="Avatar" title="Avatar" class="image-style-medium">
+
+
+</div>
+      
+  </article>
+
+    <div>
+      <div class="comment__submitted">
+        Jason Moore | September 7, 2020
+        <div class="rate-widget thumbsup"><form class="comment-content-211651-updown-rate-widget-0 vote-form" id="rate-widget-base-form--4" data-drupal-selector="comment-content-211651-updown-rate-widget-0" action="/article/20/9/ssh" method="post" accept-charset="UTF-8">
+    <div class="rate-widget-thumbs-up">
+    <div class="thumbsup-rating-wrapper rate-disabled" can-edit="false"><div class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled">
+  <label class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled rating-label thumbsup-rating-label thumbsup-rating-label-up vote-pending rate-thumbs-up-btn-up"><input twig-suggestion="rating-input" class="rating-input thumbsup-rating-input form-radio" data-drupal-selector="edit-value-1-4" disabled="disabled" type="radio" id="edit-value-1--4" name="value" value="1">
+</label>
+  </div>
+</div><input data-drupal-selector="form-zv4q-ity8mvxg0nsh6tjtemujzyfw-az0na-pepcugm" type="hidden" name="form_build_id" value="form-Zv4Q-ItY8mVxg0NSh6tjtEmUJZYfw_az0na-PepCugM">
+<input data-drupal-selector="edit-comment-content-211651-updown-rate-widget-0" type="hidden" name="form_id" value="comment_content_211651_updown_rate_widget_0">
+<input class="thumbsup-rating-submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--8" name="op" value="Save">
+<div class="vote-result js-form-wrapper form-wrapper" data-drupal-selector="edit-result" id="edit-result--4"><div class="rate-widget-thumbs-up rate-score">
+            No readers like this yet.
+    </div>
+</div>
+
+    <div class="rate-score"></div>
+  </div>
+
+
+</form>
+</div>
+
+      </div>
+      <div class="content">
+        
+            <div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"><p>Great article, appreciate your hard work! This is good advice too, so many systems get compromised because of a weak password.</p>
+</div>
+      
+      </div>
+    </div>
+        
+  </footer>
+
+</article>
+
+  
+<article data-comment-user-id="0" id="comment-211656" class="comment js-comment by-anonymous">
+    <mark class="hidden" data-comment-timestamp="1599497112"></mark>
+
+  <footer class="comment__meta">
+    <article class="media media--type-image media--view-mode-byline">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/medium/public/osdc_default_avatar_1.png?itok=G0WcUo3c" width="100" height="100" alt="Avatar" title="Avatar" class="image-style-medium">
+
+
+</div>
+      
+  </article>
+
+    <div>
+      <div class="comment__submitted">
+        Rafael da Silva Batista | September 7, 2020
+        <div class="rate-widget thumbsup"><form class="comment-content-211656-updown-rate-widget-0 vote-form" id="rate-widget-base-form--5" data-drupal-selector="comment-content-211656-updown-rate-widget-0" action="/article/20/9/ssh" method="post" accept-charset="UTF-8">
+    <div class="rate-widget-thumbs-up">
+    <div class="thumbsup-rating-wrapper rate-disabled" can-edit="false"><div class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled">
+  <label class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled rating-label thumbsup-rating-label thumbsup-rating-label-up vote-pending rate-thumbs-up-btn-up"><input twig-suggestion="rating-input" class="rating-input thumbsup-rating-input form-radio" data-drupal-selector="edit-value-1-5" disabled="disabled" type="radio" id="edit-value-1--5" name="value" value="1">
+</label>
+  </div>
+</div><input data-drupal-selector="form-q09bxkpbwnmfqi8wcmijf0gssayrqj231ftmnkr5lsa" type="hidden" name="form_build_id" value="form-q09BXKpbWNmfQi8WcmIJf0GssAyRqJ231FtmNKR5LSA">
+<input data-drupal-selector="edit-comment-content-211656-updown-rate-widget-0" type="hidden" name="form_id" value="comment_content_211656_updown_rate_widget_0">
+<input class="thumbsup-rating-submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--10" name="op" value="Save">
+<div class="vote-result js-form-wrapper form-wrapper" data-drupal-selector="edit-result" id="edit-result--5"><div class="rate-widget-thumbs-up rate-score">
+            No readers like this yet.
+    </div>
+</div>
+
+    <div class="rate-score"></div>
+  </div>
+
+
+</form>
+</div>
+
+      </div>
+      <div class="content">
+        
+            <div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"><p>it didn&apos;t work.I&apos;ve the following environment for studing: ubuntu server which has been accessed by my client (fedora). I was able to create the priv key and the public one on the server side (ubuntu server) then I ran:</p>
+<p>ssh-copy-id -i ~/.ssh/lan.pub my_user@My_Server</p>
+<p>Does it must run on the server side or on my client machine?</p>
+</div>
+      
+      </div>
+    </div>
+        
+  </footer>
+
+</article>
+
+
+<div class="indented">  
+<article data-comment-user-id="15261" id="comment-211661" class="comment js-comment by-node-author">
+    <mark class="hidden" data-comment-timestamp="1599507706"></mark>
+
+  <footer class="comment__meta">
+    <article class="media media--type-image media--view-mode-byline">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/medium/public/osdc_default_avatar_1.png?itok=G0WcUo3c" width="100" height="100" alt="Avatar" title="Avatar" class="image-style-medium">
+
+
+</div>
+      
+  </article>
+
+    <div>
+      <div class="comment__submitted">
+        <a href="/users/seth">Seth Kenlon</a> | September 7, 2020
+        <div class="rate-widget thumbsup"><form class="comment-content-211661-updown-rate-widget-0 vote-form" id="rate-widget-base-form--6" data-drupal-selector="comment-content-211661-updown-rate-widget-0" action="/article/20/9/ssh" method="post" accept-charset="UTF-8">
+    <div class="rate-widget-thumbs-up">
+    <div class="thumbsup-rating-wrapper rate-disabled" can-edit="false"><div class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled">
+  <label class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled rating-label thumbsup-rating-label thumbsup-rating-label-up vote-pending rate-thumbs-up-btn-up"><input twig-suggestion="rating-input" class="rating-input thumbsup-rating-input form-radio" data-drupal-selector="edit-value-1-6" disabled="disabled" type="radio" id="edit-value-1--6" name="value" value="1">
+</label>
+  </div>
+</div><input data-drupal-selector="form-ol4r2tg0d-nh9s2kczij7-sicm1gtdsoqdbnvckfitg" type="hidden" name="form_build_id" value="form-oL4r2tG0D_Nh9s2kczIJ7-sicM1GtdsoqdbNVCKfITg">
+<input data-drupal-selector="edit-comment-content-211661-updown-rate-widget-0" type="hidden" name="form_id" value="comment_content_211661_updown_rate_widget_0">
+<input class="thumbsup-rating-submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--12" name="op" value="Save">
+<div class="vote-result js-form-wrapper form-wrapper" data-drupal-selector="edit-result" id="edit-result--6"><div class="rate-widget-thumbs-up rate-score">
+            No readers like this yet.
+    </div>
+</div>
+
+    <div class="rate-score"></div>
+  </div>
+
+
+</form>
+</div>
+
+      </div>
+      <div class="content">
+        
+            <div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"><p>When you use ssh-copy-id, you use it from the machine you want to SSH *from* (this is considered your &quot;local&quot; machine). In the scenario you describe, that means you&apos;ll run it from your Fedora machine. It sounds like you did that (I assume your server is My_Server), so it should work. I&apos;d need to know more about what error you&apos;ve encountered.</p>
+<p>The comment section isn&apos;t the greatest format for support, though. I suggest going over to <a href="https://linuxquestions.org" rel="ugc">https://linuxquestions.org</a>, signing up for an account (it&apos;s &#x24;0), and asking for help there. Lots of people eager to help.</p>
+</div>
+      
+      </div>
+    </div>
+              <p class="parent visually-hidden">In reply to <a href="#comment-211656" class="permalink" rel="bookmark" hreflang="und">it didn&apos;t work.I&apos;ve the</a> by <span>Rafael da Silv&#x2026; (not verified)</span></p>
+    
+  </footer>
+
+</article>
+
+</div>  
+<article data-comment-user-id="12538" id="comment-211716" class="comment js-comment">
+    <mark class="hidden" data-comment-timestamp="1599674008"></mark>
+
+  <footer class="comment__meta">
+    <article class="media media--type-image media--view-mode-byline">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/medium/public/osdc_default_avatar_1.png?itok=G0WcUo3c" width="100" height="100" alt="Avatar" title="Avatar" class="image-style-medium">
+
+
+</div>
+      
+  </article>
+
+    <div>
+      <div class="comment__submitted">
+        <a href="/users/jonathan">jonathan</a> | September 8, 2020
+        <div class="rate-widget thumbsup"><form class="comment-content-211716-updown-rate-widget-0 vote-form" id="rate-widget-base-form--7" data-drupal-selector="comment-content-211716-updown-rate-widget-0" action="/article/20/9/ssh" method="post" accept-charset="UTF-8">
+    <div class="rate-widget-thumbs-up">
+    <div class="thumbsup-rating-wrapper rate-disabled" can-edit="false"><div class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled">
+  <label class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled rating-label thumbsup-rating-label thumbsup-rating-label-up vote-pending rate-thumbs-up-btn-up"><input twig-suggestion="rating-input" class="rating-input thumbsup-rating-input form-radio" data-drupal-selector="edit-value-1-7" disabled="disabled" type="radio" id="edit-value-1--7" name="value" value="1">
+</label>
+  </div>
+</div><input data-drupal-selector="form-nw4xyoyobwy7hnkwizwryaclef2qakllqm1pdxr2zck" type="hidden" name="form_build_id" value="form-Nw4XYOYoBwY7hNKwiZwryacLef2QakllQm1Pdxr2zCk">
+<input data-drupal-selector="edit-comment-content-211716-updown-rate-widget-0" type="hidden" name="form_id" value="comment_content_211716_updown_rate_widget_0">
+<input class="thumbsup-rating-submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--14" name="op" value="Save">
+<div class="vote-result js-form-wrapper form-wrapper" data-drupal-selector="edit-result" id="edit-result--7"><div class="rate-widget-thumbs-up rate-score">
+            No readers like this yet.
+    </div>
+</div>
+
+    <div class="rate-score"></div>
+  </div>
+
+
+</form>
+</div>
+
+      </div>
+      <div class="content">
+        
+            <div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"><p>You should always protect your private key with a passphrase. We had to disable SSH key access to our HPC system because users didn&apos;t use a passphrase with their key.</p>
+</div>
+      
+      </div>
+    </div>
+        
+  </footer>
+
+</article>
+
+
+<div class="indented">  
+<article data-comment-user-id="15261" id="comment-211786" class="comment js-comment by-node-author">
+    <mark class="hidden" data-comment-timestamp="1599674387"></mark>
+
+  <footer class="comment__meta">
+    <article class="media media--type-image media--view-mode-byline">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/medium/public/osdc_default_avatar_1.png?itok=G0WcUo3c" width="100" height="100" alt="Avatar" title="Avatar" class="image-style-medium">
+
+
+</div>
+      
+  </article>
+
+    <div>
+      <div class="comment__submitted">
+        <a href="/users/seth">Seth Kenlon</a> | September 9, 2020
+        <div class="rate-widget thumbsup"><form class="comment-content-211786-updown-rate-widget-0 vote-form" id="rate-widget-base-form--8" data-drupal-selector="comment-content-211786-updown-rate-widget-0" action="/article/20/9/ssh" method="post" accept-charset="UTF-8">
+    <div class="rate-widget-thumbs-up">
+    <div class="thumbsup-rating-wrapper rate-disabled" can-edit="false"><div class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled">
+  <label class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled rating-label thumbsup-rating-label thumbsup-rating-label-up vote-pending rate-thumbs-up-btn-up"><input twig-suggestion="rating-input" class="rating-input thumbsup-rating-input form-radio" data-drupal-selector="edit-value-1-8" disabled="disabled" type="radio" id="edit-value-1--8" name="value" value="1">
+</label>
+  </div>
+</div><input data-drupal-selector="form-pthkwquttry7myrinv8ktizn4u-kwoq8neqhdf1ixzw" type="hidden" name="form_build_id" value="form-PtHkWqUtTRY7myrINV8ktizN4U-kwoq8NeQhDf1Ixzw">
+<input data-drupal-selector="edit-comment-content-211786-updown-rate-widget-0" type="hidden" name="form_id" value="comment_content_211786_updown_rate_widget_0">
+<input class="thumbsup-rating-submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--16" name="op" value="Save">
+<div class="vote-result js-form-wrapper form-wrapper" data-drupal-selector="edit-result" id="edit-result--8"><div class="rate-widget-thumbs-up rate-score">
+            No readers like this yet.
+    </div>
+</div>
+
+    <div class="rate-score"></div>
+  </div>
+
+
+</form>
+</div>
+
+      </div>
+      <div class="content">
+        
+            <div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"><p>Great point. I&apos;ve updated the article to reinforce the importance of a passphrase on the key itself.</p>
+</div>
+      
+      </div>
+    </div>
+              <p class="parent visually-hidden">In reply to <a href="#comment-211716" class="permalink" rel="bookmark" hreflang="und">You do realize that</a> by <a title="View user profile." href="/users/jonathan" class="username">jonathan</a></p>
+    
+  </footer>
+
+</article>
+
+</div>  
+<article data-comment-user-id="0" id="comment-211766" class="comment js-comment by-anonymous">
+    <mark class="hidden" data-comment-timestamp="1599655895"></mark>
+
+  <footer class="comment__meta">
+    <article class="media media--type-image media--view-mode-byline">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/medium/public/osdc_default_avatar_1.png?itok=G0WcUo3c" width="100" height="100" alt="Avatar" title="Avatar" class="image-style-medium">
+
+
+</div>
+      
+  </article>
+
+    <div>
+      <div class="comment__submitted">
+        Steven Pemberton | September 9, 2020
+        <div class="rate-widget thumbsup"><form class="comment-content-211766-updown-rate-widget-0 vote-form" id="rate-widget-base-form--9" data-drupal-selector="comment-content-211766-updown-rate-widget-0" action="/article/20/9/ssh" method="post" accept-charset="UTF-8">
+    <div class="rate-widget-thumbs-up">
+    <div class="thumbsup-rating-wrapper rate-disabled" can-edit="false"><div class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled">
+  <label class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled rating-label thumbsup-rating-label thumbsup-rating-label-up vote-pending rate-thumbs-up-btn-up"><input twig-suggestion="rating-input" class="rating-input thumbsup-rating-input form-radio" data-drupal-selector="edit-value-1-9" disabled="disabled" type="radio" id="edit-value-1--9" name="value" value="1">
+</label>
+  </div>
+</div><input data-drupal-selector="form-w72vt7wkfg3ehx9-hswwpb7c-eftv2pui8fcf7pjokw" type="hidden" name="form_build_id" value="form-w72vt7wKFG3eHX9-HSWWpb7C_eFtv2PUI8fcf7Pjokw">
+<input data-drupal-selector="edit-comment-content-211766-updown-rate-widget-0" type="hidden" name="form_id" value="comment_content_211766_updown_rate_widget_0">
+<input class="thumbsup-rating-submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--18" name="op" value="Save">
+<div class="vote-result js-form-wrapper form-wrapper" data-drupal-selector="edit-result" id="edit-result--9"><div class="rate-widget-thumbs-up rate-score">
+            No readers like this yet.
+    </div>
+</div>
+
+    <div class="rate-score"></div>
+  </div>
+
+
+</form>
+</div>
+
+      </div>
+      <div class="content">
+        
+            <div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"><p>Here&apos;s another *really* useful hint:</p>
+<p>ssh -Y sethkenlon@10.1.1.5</p>
+<p>Then you can run any X-based program from the remote machine, and the windows show up on your local machine.</p>
+<p>So I log in to my Raspberry Pi and run</p>
+<p>   &#x24; pcmanfm</p>
+<p>and this runs the file browser, with the windows on my local machine!</p>
+</div>
+      
+      </div>
+    </div>
+        
+  </footer>
+
+</article>
+
+  
+<article data-comment-user-id="0" id="comment-212136" class="comment js-comment by-anonymous">
+    <mark class="hidden" data-comment-timestamp="1600761548"></mark>
+
+  <footer class="comment__meta">
+    <article class="media media--type-image media--view-mode-byline">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/medium/public/osdc_default_avatar_1.png?itok=G0WcUo3c" width="100" height="100" alt="Avatar" title="Avatar" class="image-style-medium">
+
+
+</div>
+      
+  </article>
+
+    <div>
+      <div class="comment__submitted">
+        Joost Ringoot | September 22, 2020
+        <div class="rate-widget thumbsup"><form class="comment-content-212136-updown-rate-widget-0 vote-form" id="rate-widget-base-form--10" data-drupal-selector="comment-content-212136-updown-rate-widget-0" action="/article/20/9/ssh" method="post" accept-charset="UTF-8">
+    <div class="rate-widget-thumbs-up">
+    <div class="thumbsup-rating-wrapper rate-disabled" can-edit="false"><div class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled">
+  <label class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled rating-label thumbsup-rating-label thumbsup-rating-label-up vote-pending rate-thumbs-up-btn-up"><input twig-suggestion="rating-input" class="rating-input thumbsup-rating-input form-radio" data-drupal-selector="edit-value-1-10" disabled="disabled" type="radio" id="edit-value-1--10" name="value" value="1">
+</label>
+  </div>
+</div><input data-drupal-selector="form-u0rapw0qbxxpm1c3vhdlid0u0bv2cyjasz56c-wuppc" type="hidden" name="form_build_id" value="form-u0RAPw0QbXxPm1c3VhDLid0U0bV2cyjAsz56c-wUPpc">
+<input data-drupal-selector="edit-comment-content-212136-updown-rate-widget-0" type="hidden" name="form_id" value="comment_content_212136_updown_rate_widget_0">
+<input class="thumbsup-rating-submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--20" name="op" value="Save">
+<div class="vote-result js-form-wrapper form-wrapper" data-drupal-selector="edit-result" id="edit-result--10"><div class="rate-widget-thumbs-up rate-score">
+            No readers like this yet.
+    </div>
+</div>
+
+    <div class="rate-score"></div>
+  </div>
+
+
+</form>
+</div>
+
+      </div>
+      <div class="content">
+        
+            <div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"><p>just some improving remark:</p>
+<p>Instead of specifying the sshkey in the commandline, you can use ssh-agent:<br>
+First associate the key just once with the agent</p>
+<p>   eval `ssh-agent`<br>
+   ssh-add</p>
+<p>then you can use</p>
+<p>   ssh-copy-id remotelogin@remotehost </p>
+<p>to copy all the keys registered in the ssh-agent to the remotehost.</p>
+<p>next time ssh will  try automaticly to use the key associated with the ssh-agent</p>
+</div>
+      
+      </div>
+    </div>
+        
+  </footer>
+
+</article>
+
+
+<div class="indented">  
+<article data-comment-user-id="15261" id="comment-212196" class="comment js-comment by-node-author">
+    <mark class="hidden" data-comment-timestamp="1600807255"></mark>
+
+  <footer class="comment__meta">
+    <article class="media media--type-image media--view-mode-byline">
+  
+      
+            <div class="field field--name-field-media-image field--type-image field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/medium/public/osdc_default_avatar_1.png?itok=G0WcUo3c" width="100" height="100" alt="Avatar" title="Avatar" class="image-style-medium">
+
+
+</div>
+      
+  </article>
+
+    <div>
+      <div class="comment__submitted">
+        <a href="/users/seth">Seth Kenlon</a> | September 22, 2020
+        <div class="rate-widget thumbsup"><form class="comment-content-212196-updown-rate-widget-0 vote-form" id="rate-widget-base-form--11" data-drupal-selector="comment-content-212196-updown-rate-widget-0" action="/article/20/9/ssh" method="post" accept-charset="UTF-8">
+    <div class="rate-widget-thumbs-up">
+    <div class="thumbsup-rating-wrapper rate-disabled" can-edit="false"><div class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled">
+  <label class="form-item js-form-item form-type-radio js-form-type-radio form-item-value js-form-item-value form-disabled rating-label thumbsup-rating-label thumbsup-rating-label-up vote-pending rate-thumbs-up-btn-up"><input twig-suggestion="rating-input" class="rating-input thumbsup-rating-input form-radio" data-drupal-selector="edit-value-1-11" disabled="disabled" type="radio" id="edit-value-1--11" name="value" value="1">
+</label>
+  </div>
+</div><input data-drupal-selector="form-omqdjgg6phc0j4knom7oiphfmfhzdcddmrvtxx-k3ne" type="hidden" name="form_build_id" value="form-oMqDJgG6Phc0j4KnOm7OiPHFMFhZDcddMRvTXX-k3NE">
+<input data-drupal-selector="edit-comment-content-212196-updown-rate-widget-0" type="hidden" name="form_id" value="comment_content_212196_updown_rate_widget_0">
+<input class="thumbsup-rating-submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-submit" data-disable-refocus="true" type="submit" id="edit-submit--22" name="op" value="Save">
+<div class="vote-result js-form-wrapper form-wrapper" data-drupal-selector="edit-result" id="edit-result--11"><div class="rate-widget-thumbs-up rate-score">
+            No readers like this yet.
+    </div>
+</div>
+
+    <div class="rate-score"></div>
+  </div>
+
+
+</form>
+</div>
+
+      </div>
+      <div class="content">
+        
+            <div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"><p>Great workflow. I like to teach the manual way first so it feels less &quot;magical&quot; (plus I use -i a lot because I have unique keys for different hosts). But I like your method, too. Maybe it&apos;s material for an add-on article!</p>
+</div>
+      
+      </div>
+    </div>
+              <p class="parent visually-hidden">In reply to <a href="#comment-212136" class="permalink" rel="bookmark" hreflang="und">just some improving remark:</a> by <span>Joost Ringoot (not verified)</span></p>
+    
+  </footer>
+
+</article>
+
+</div>
+  
+</section>
+
+  </div>
+<div class="views-element-container related-articles block block-views block-views-blockrelated-articles-related-articles">
+  
+      <h2 class="related-articles__title">Related Content</h2>
+    
+      <div><div class="view view-related-articles view-id-related_articles view-display-id-related_articles js-view-dom-id-9803b8d39bb12d6d3e20d149e9fb35c08281e449b263102feba79a63f40a6906">
+  
+    
+      
+      <div class="view-content">
+          <div class="views-row"><div class="views-field views-field-field-lead-image"><div class="field-content">       <a href="/article/23/4/linux-gnome-44-features" hreflang="en"><img loading="lazy" src="/sites/default/files/styles/222x125/public/lead-images/custom_gnomes.png?itok=cERF8C4e" width="222" height="125" alt="GNOME" title="GNOME" class="image-style-_22x125">
+
+</a>
+   </div></div><div class="views-field views-field-title"><span class="field-content"><a href="/article/23/4/linux-gnome-44-features" hreflang="en">What&apos;s new in GNOME 44?</a></span></div></div>
+    <div class="views-row"><div class="views-field views-field-field-lead-image"><div class="field-content">       <a href="/article/23/4/5-reasons-virtual-machines-still-matter" hreflang="en"><img loading="lazy" src="/sites/default/files/styles/222x125/public/lead-images/computer_space_graphic_cosmic.png?itok=5rMxPHCU" width="222" height="125" alt="Computer laptop in space" title="Computer laptop in space" class="image-style-_22x125">
+
+</a>
+   </div></div><div class="views-field views-field-title"><span class="field-content"><a href="/article/23/4/5-reasons-virtual-machines-still-matter" hreflang="en">5 reasons virtual machines still matter</a></span></div></div>
+    <div class="views-row"><div class="views-field views-field-field-lead-image"><div class="field-content">       <a href="/article/23/4/image-editing-linux-python" hreflang="en"><img loading="lazy" src="/sites/default/files/styles/222x125/public/lead-images/painting_computer_screen_art_design_creative.png?itok=QNbZrbH6" width="222" height="125" alt="Painting art on a computer screen" title="Painting art on a computer screen" class="image-style-_22x125">
+
+</a>
+   </div></div><div class="views-field views-field-title"><span class="field-content"><a href="/article/23/4/image-editing-linux-python" hreflang="en">Remove the background from an image with this Linux command</a></span></div></div>
+
+    </div>
+  
+          </div>
+</div>
+
+  </div>
+
+<div class="block block-layout-builder block-field-blocknodearticlefield-default-license">
+  
+    
+      
+            <div class="field field--name-field-default-license field--type-list-string field--label-hidden field__item"><a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+        <img alt="Creative Commons License" src="/themes/osdc/assets/img/cc-by-sa-4.png" title="This work is licensed under a Creative Commons Attribution-Share Alike 4.0 International License."></a>This work is licensed under a Creative Commons Attribution-Share Alike 4.0 International License.</div>
+      
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+</article>
+
+
+
+
+  </div>
+
+  </div>
+
+    </div>
+  </main>
+
+      <footer class="global_footer">
+      <div class="wrapper">
+          <div class="region region-left-footer">
+    <div id="block-aboutthissitefooter" class="block block-block-content block-block-content1d00183d-1f84-4ed3-9367-c632014cd322">
+  
+      <h2>About This Site</h2>
+    
+      
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><p>The opinions expressed on this website are those of each author, not of the author&apos;s employer or of Red Hat.</p>
+<p><a href="/">Opensource.com</a> aspires to publish all content under a <a href="https://creativecommons.org/licenses/">Creative Commons license</a> but may not be able to do so in all cases. You are responsible for ensuring that you have the necessary permission to reuse any work on this site. Red Hat and the Red Hat logo are trademarks of Red Hat, Inc., registered in the United States and other countries.</p>
+<p>A note on advertising: Opensource.com does not sell advertising on the site or in any of its newsletters.</p>
+</div>
+      
+  </div>
+
+  </div>
+
+          <div class="region region-right-footer">
+    <div id="block-sitebranding" class="block block-system block-system-branding-block">
+  
+    
+    <div class="branding">
+          <a href="/" rel="home" aria-label class="branding__logo">
+        <img src="/themes/osdc/logo.svg" alt="Home">
+      </a>
+      </div>
+</div>
+
+  </div>
+
+          <div class="region region-copyright">
+    <div id="block-copyrightfooter" class="block block-block-content block-block-contentc0a744a4-2740-4f8a-a693-ee8d7cb5ff86">
+  
+    
+      
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><p>Copyright &#xa9;<span id="copyright-year">2021</span> Red Hat, Inc.</p>
+</div>
+      
+  </div>
+<nav role="navigation" aria-labelledby="block-legal-menu" id="block-legal" class="block block-menu navigation menu--legal">
+            
+  <h2 class="visually-hidden" id="block-legal-menu">Legal</h2>
+  
+
+        
+              <ul class="menu">
+                    <li class="menu-item">
+        <a href="/privacy-policy" data-drupal-link-system-path="node/17705">Privacy Policy</a>
+              </li>
+                <li class="menu-item">
+        <a href="/legal" data-drupal-link-system-path="legal">Terms of use</a>
+              </li>
+                <li class="menu-item">
+        <span id="teconsent"></span>
+              </li>
+        </ul>
+  
+
+
+  </nav>
+
+  </div>
+
+      </div>
+      <div id="consent_blackbar"></div>
+
+    </footer>
+    </div>
+  </div>
+
+    <cpx-reporter event="User Detected" auto><script type="data">{"loggedIn":false}</script>
+</cpx-reporter>
+<cpx-reporter auto event="Page Load Completed"></cpx-reporter>
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/63791","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJxVUVtyxCAMuxCEI2UIeANdg6kN2aanr_PYafsBIwv5gRzQi-xu8QImXDjXCLVDfMcFRPwK8o4rRdXqJTW3Bt39wVPKa0I9_UP1VIpWcpFH8zjdoV12u2V4AauAQdt14KrvH58DeJ8exOV6qYo85m8w0XePfgeeC3TFqwvta2ZoxJo8a-VGVWsbFdHoc8wSaNNqTulAaArE7N0jo8qn4FvPVA1JDM5zzwHBdlAL-OZGT8R2QQrPf8zR_SLuz8gVrUiLxws3whsxoFcfbSD9og53kgKeQzKH6m3MgS3m-hTDmuBG3aiDTYBNJzqpl-1plEVGM5y0d4Rt9mrarsOLi1rllz_Mmk-33N3Z5g7FBszhqWuVXTS8Vn4sQtx5T4XiQPgBL_vNZA","theme":"osdc","theme_token":null},"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true,"\/article\/20\/9\/ssh?ajax_form=1":true,"\/site-search":true},"ajax":{"edit-submit--22":{"disable-refocus":true,"callback":"::ajaxSubmit","event":"click","wrapper":"rate-widget-base-form--11","progress":{"type":null},"url":"\/article\/20\/9\/ssh?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Save"}},"edit-submit--20":{"disable-refocus":true,"callback":"::ajaxSubmit","event":"click","wrapper":"rate-widget-base-form--10","progress":{"type":null},"url":"\/article\/20\/9\/ssh?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Save"}},"edit-submit--18":{"disable-refocus":true,"callback":"::ajaxSubmit","event":"click","wrapper":"rate-widget-base-form--9","progress":{"type":null},"url":"\/article\/20\/9\/ssh?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Save"}},"edit-submit--16":{"disable-refocus":true,"callback":"::ajaxSubmit","event":"click","wrapper":"rate-widget-base-form--8","progress":{"type":null},"url":"\/article\/20\/9\/ssh?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Save"}},"edit-submit--14":{"disable-refocus":true,"callback":"::ajaxSubmit","event":"click","wrapper":"rate-widget-base-form--7","progress":{"type":null},"url":"\/article\/20\/9\/ssh?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Save"}},"edit-submit--12":{"disable-refocus":true,"callback":"::ajaxSubmit","event":"click","wrapper":"rate-widget-base-form--6","progress":{"type":null},"url":"\/article\/20\/9\/ssh?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Save"}},"edit-submit--10":{"disable-refocus":true,"callback":"::ajaxSubmit","event":"click","wrapper":"rate-widget-base-form--5","progress":{"type":null},"url":"\/article\/20\/9\/ssh?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Save"}},"edit-submit--8":{"disable-refocus":true,"callback":"::ajaxSubmit","event":"click","wrapper":"rate-widget-base-form--4","progress":{"type":null},"url":"\/article\/20\/9\/ssh?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Save"}},"edit-submit--6":{"disable-refocus":true,"callback":"::ajaxSubmit","event":"click","wrapper":"rate-widget-base-form--3","progress":{"type":null},"url":"\/article\/20\/9\/ssh?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Save"}},"edit-submit--4":{"disable-refocus":true,"callback":"::ajaxSubmit","event":"click","wrapper":"rate-widget-base-form--2","progress":{"type":null},"url":"\/article\/20\/9\/ssh?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Save"}},"edit-submit--2":{"disable-refocus":true,"callback":"::ajaxSubmit","event":"click","wrapper":"rate-widget-base-form","progress":{"type":null},"url":"\/article\/20\/9\/ssh?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"Save"}}},"user":{"uid":0,"permissionsHash":"bc13164d8931f8d14b743e3c22c9159308b51a70c1eafe240ce98221f01ff908"}}</script>
+<script src="/sites/default/files/js/js_Wlv6wa8kL6PCkC1orXiTY8r2QgMkdPttdi_yc1ADois.js?scope=footer&amp;delta=0&amp;language=en&amp;theme=osdc&amp;include=eJxNj2tywyAMhC9kzJE8MmwNKSAqhFPfvkqbTvJDM6vHfpIiKRW6IFuFmj586N-boLOoFQPXzg1NF0mmI84t2tT2a_GBm1rPZUV1oeTwibjwiMEfhXcqf5qmJhb34C_GqObwUWansj5Tt1_uzLhDFiGFn-1khUso_b90d5pm3cfsxhD4bJulGeL2NSHX-sFSn-tEcyhwChrmDhwxWu4d6t_0mvKRioXexus3MuJl9uGjnfcD8N5vCA"></script>
+<script src="/themes/osdc/node_modules/%40patternfly/pfe-readtime/dist/pfe-readtime.min.js?sqka6y" type="module"></script>
+<script src="/sites/default/files/js/js_voP2o-tkFoPY50p8e_27frCE_dzmmwsPPiLCbMcSICI.js?scope=footer&amp;delta=2&amp;language=en&amp;theme=osdc&amp;include=eJxNj2tywyAMhC9kzJE8MmwNKSAqhFPfvkqbTvJDM6vHfpIiKRW6IFuFmj586N-boLOoFQPXzg1NF0mmI84t2tT2a_GBm1rPZUV1oeTwibjwiMEfhXcqf5qmJhb34C_GqObwUWansj5Tt1_uzLhDFiGFn-1khUso_b90d5pm3cfsxhD4bJulGeL2NSHX-sFSn-tEcyhwChrmDhwxWu4d6t_0mvKRioXexus3MuJl9uGjnfcD8N5vCA"></script>
+<script src="/themes/osdc/node_modules/%40patternfly/pfe-avatar/dist/pfe-avatar.min.js?sqka6y" type="module"></script>
+<script src="/sites/default/files/js/js_Yeg9i673sLS1FuYednItMRDAPgj4nISj1qiGUZRrNeA.js?scope=footer&amp;delta=4&amp;language=en&amp;theme=osdc&amp;include=eJxNj2tywyAMhC9kzJE8MmwNKSAqhFPfvkqbTvJDM6vHfpIiKRW6IFuFmj586N-boLOoFQPXzg1NF0mmI84t2tT2a_GBm1rPZUV1oeTwibjwiMEfhXcqf5qmJhb34C_GqObwUWansj5Tt1_uzLhDFiGFn-1khUso_b90d5pm3cfsxhD4bJulGeL2NSHX-sFSn-tEcyhwChrmDhwxWu4d6t_0mvKRioXexus3MuJl9uGjnfcD8N5vCA"></script>
+
+  </body>
+</html>

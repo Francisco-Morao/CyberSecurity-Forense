@@ -1,0 +1,450 @@
+
+<!DOCTYPE html>
+<html prefix="og: http://ogp.me/ns#" lang="pt-pt" dir="ltr" class='com_sppagebuilder view-page itemid-1082 j31 mm-hover'>
+
+<head>
+    <base href="https://lisboaaberta.cm-lisboa.pt/index.php/pt/lisboa-inteligente" />
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<meta name="keywords" content="Lisboa Aberta" />
+	<meta name="description" content="Lisboa Aberta" />
+	<meta name="generator" content="Joomla! - Open Source Content Management" />
+	<title>Lisboa Inteligente</title>
+	<link href="/templates/itl_hudson/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+	<link href="https://lisboaaberta.cm-lisboa.pt/index.php/pt/component/search/?Itemid=1082&amp;format=opensearch" rel="search" title="Pesquisa LISBOA ABERTA" type="application/opensearchdescription+xml" />
+	<link href="/templates/itl_hudson/local/css/bootstrap.css" rel="stylesheet" type="text/css" />
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.4.1/css/simple-line-icons.min.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/itl_hudson/css/k2.css" rel="stylesheet" type="text/css" />
+	<link href="/components/com_sppagebuilder/assets/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+	<link href="/components/com_sppagebuilder/assets/css/animate.min.css" rel="stylesheet" type="text/css" />
+	<link href="/components/com_sppagebuilder/assets/css/sppagebuilder.css" rel="stylesheet" type="text/css" />
+	<link href="/components/com_sppagebuilder/assets/css/sppagecontainer.css" rel="stylesheet" type="text/css" />
+	<link href="/components/com_sppagebuilder/assets/css/magnific-popup.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/system/css/system.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/itl_hudson/local/css/template.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/itl_hudson/local/css/megamenu.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/itl_hudson/fonts/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800" rel="stylesheet" type="text/css" />
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+	<link href="/templates/itl_hudson/fonts/style.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/itl_hudson/css/hover.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/itl_hudson/css/ui.progress-bar.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/itl_hudson/css/owl.carousel.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/itl_hudson/css/owl.theme.css" rel="stylesheet" type="text/css" />
+	<link href="/media/plg_system_eprivacy/css/definitions.min.css?2ccc616ebff9823e7792e9b60a003e19" rel="stylesheet" type="text/css" />
+	<style type="text/css">
+.sp-page-builder .page-content #section-id-1640603815924{padding-top:5px;padding-right:5px;padding-bottom:5px;padding-left:5px;margin-top:-100px;margin-right:-100px;margin-bottom:-100px;margin-left:-100px;}#sppb-addon-1699266661737 {box-shadow:0 0 0 0 #ffffff;margin:-50 -50 -50 -50;padding:-50 -50 -50 -50;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-1699266661737 {margin-top:0;margin-right:0;margin-bottom:20px;margin-left:0;}}@media (max-width:767px) {#sppb-addon-1699266661737 {margin-top:0;margin-right:0;margin-bottom:10px;margin-left:0;}}#sppb-addon-1699266661708 {box-shadow:0 0 0 0 #ffffff;margin:-10 0 0px 0;padding:-20 -20 -20 -20;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-1699266661708 {margin-top:0;margin-right:0;margin-bottom:20px;margin-left:0;}}@media (max-width:767px) {#sppb-addon-1699266661708 {margin-top:0;margin-right:0;margin-bottom:10px;margin-left:0;}}#sppb-addon-1699266661708{ font-size:16px; }.sp-page-builder .page-content #section-id-1494847035476{padding-top:100px;padding-right:0px;padding-bottom:70px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}@media (max-width:767px) { .sp-page-builder .page-content #section-id-1494847035476{padding-top:50px;padding-bottom:50px;} }#sppb-addon-1698778567683 {box-shadow:0 0 0 0 #ffffff;margin:0 0 10px 0;}#sppb-addon-1698778567683 .sppb-addon-title {margin-top:0px;margin-bottom:30px;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-1698778567683 {margin-top:0;margin-right:0;margin-bottom:20px;margin-left:0;}}@media (max-width:767px) {#sppb-addon-1698778567683 {margin-top:0;margin-right:0;margin-bottom:10px;margin-left:0;}}#sppb-addon-1699269216492 {box-shadow:0 0 0 0 #ffffff;margin:0 0 30px 0;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-1699269216492 {margin-top:0;margin-right:0;margin-bottom:20px;margin-left:0;}}@media (max-width:767px) {#sppb-addon-1699269216492 {margin-top:0;margin-right:0;margin-bottom:10px;margin-left:0;}}.sp-page-builder .page-content #section-id-1494493363869{padding-top:30px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}.sp-page-builder .page-content #section-id-1730828414212{padding-top:30px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#sppb-addon-1730827800700 {box-shadow:0 0 0 0 #ffffff;margin:0 0 30px 0;}#sppb-addon-1730827800700 .sppb-addon-title {margin-top:0px;margin-bottom:30px;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-1730827800700 {margin-top:0;margin-right:0;margin-bottom:20px;margin-left:0;}}@media (max-width:767px) {#sppb-addon-1730827800700 {margin-top:0;margin-right:0;margin-bottom:10px;margin-left:0;}}#sppb-addon-1698940586583 {box-shadow:0 0 0 0 #ffffff;margin:0 0 30px 0;}#sppb-addon-1698940586583 .sppb-addon-title {margin-top:0px;margin-bottom:30px;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-1698940586583 {margin-top:0;margin-right:0;margin-bottom:20px;margin-left:0;}}@media (max-width:767px) {#sppb-addon-1698940586583 {margin-top:0;margin-right:0;margin-bottom:10px;margin-left:0;}}.sp-page-builder .page-content #section-id-1698939250039{padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;margin-top:0px;margin-right:0px;margin-bottom:0px;margin-left:0px;}#sppb-addon-1698940586586 {box-shadow:0 0 0 0 #ffffff;margin:20 0 30px 0;}#sppb-addon-1698940586586 .sppb-addon-title {margin-top:30px;margin-bottom:30px;}@media (min-width:768px) and (max-width:991px) {#sppb-addon-1698940586586 {margin-top:0;margin-right:0;margin-bottom:20px;margin-left:0;}}@media (max-width:767px) {#sppb-addon-1698940586586 {margin-top:0;margin-right:0;margin-bottom:10px;margin-left:0;}}
+#plg_system_eprivacy { width:0px;height:0px;clear:none; BEHAVIOR: url(#default#userdata); }
+
+	</style>
+	<script type="application/json" class="joomla-script-options new">{"csrf.token":"1119d839af1d19cfc52c6ad9dcf65e9b","plg_system_eprivacy":{"displaytype":"cookieblocker","autoopen":true,"accepted":false,"root":"\/index.php","cookies":{"sessioncookie":false,"accepted":[]},"cookie":{"domain":".lisboaaberta.cm-lisboa.pt","path":null},"loginlinks":[],"country":"not detected","cookieregex":[]},"system.paths":{"root":"","base":""}}</script>
+	<script src="/media/jui/js/jquery.min.js?2ccc616ebff9823e7792e9b60a003e19" type="text/javascript"></script>
+	<script src="/media/jui/js/jquery-noconflict.js?2ccc616ebff9823e7792e9b60a003e19" type="text/javascript"></script>
+	<script src="/media/jui/js/jquery-migrate.min.js?2ccc616ebff9823e7792e9b60a003e19" type="text/javascript"></script>
+	<script src="/media/k2/assets/js/k2.frontend.js?v=2.11.20241016&sitepath=/" type="text/javascript"></script>
+	<script src="/components/com_sppagebuilder/assets/js/jquery.parallax.js" type="text/javascript"></script>
+	<script src="/components/com_sppagebuilder/assets/js/sppagebuilder.js" type="text/javascript"></script>
+	<script src="/components/com_sppagebuilder/assets/js/jquery.magnific-popup.min.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/bootstrap/js/bootstrap.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/jquery.tap.min.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/script.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/menu.js" type="text/javascript"></script>
+	<script src="/templates/itl_hudson/js/waypoint.js" type="text/javascript"></script>
+	<script src="/templates/itl_hudson/js/owl.carousel.min.js" type="text/javascript"></script>
+	<script src="/templates/itl_hudson/js/jquery.appear.js" type="text/javascript"></script>
+	<script src="/templates/itl_hudson/js/jquery.countdown.min.js" type="text/javascript"></script>
+	<script src="/templates/itl_hudson/js/jquery.easypiechart.min.js" type="text/javascript"></script>
+	<script src="/templates/itl_hudson/js/jquery.countTo.js" type="text/javascript"></script>
+	<script src="/templates/itl_hudson/js/itl_script.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/nav-collapse.js" type="text/javascript"></script>
+	<script src="/media/plg_system_eprivacy/js/base64.min.js?2ccc616ebff9823e7792e9b60a003e19" type="text/javascript"></script>
+	<script src="/media/plg_system_eprivacy/js/eprivacy.class.min.js?2ccc616ebff9823e7792e9b60a003e19" type="text/javascript"></script>
+	<script src="/media/system/js/html5fallback.js" type="text/javascript"></script>
+	<script src="/media/system/js/core.js?2ccc616ebff9823e7792e9b60a003e19" type="text/javascript"></script>
+	<script type="text/javascript">
+;(function ($) {
+	$.ajaxSetup({
+		headers: {
+			'X-CSRF-Token': Joomla.getOptions('csrf.token')
+		}
+	});
+})(jQuery);
+	</script>
+	<meta property="og:title" content="Lisboa Inteligente" />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="https://lisboaaberta.cm-lisboa.pt/index.php/pt/lisboa-inteligente" />
+	<meta property="og:site_name" content="LISBOA ABERTA" />
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:site" content="LISBOA ABERTA" />
+
+    
+<!-- META FOR IOS & HANDHELD -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+	<style type="text/stylesheet">
+		@-webkit-viewport   { width: device-width; }
+		@-moz-viewport      { width: device-width; }
+		@-ms-viewport       { width: device-width; }
+		@-o-viewport        { width: device-width; }
+		@viewport           { width: device-width; }
+	</style>
+	<script type="text/javascript">
+		//<![CDATA[
+		if (navigator.userAgent.match(/IEMobile\/10\.0/)) {
+			var msViewportStyle = document.createElement("style");
+			msViewportStyle.appendChild(
+				document.createTextNode("@-ms-viewport{width:auto!important}")
+			);
+			document.getElementsByTagName("head")[0].appendChild(msViewportStyle);
+		}
+		//]]>
+	</script>
+<meta name="HandheldFriendly" content="true"/>
+<meta name="apple-mobile-web-app-capable" content="YES"/>
+<!-- //META FOR IOS & HANDHELD -->
+
+
+
+
+<!-- Le HTML5 shim and media query for IE8 support -->
+<!--[if lt IE 9]>
+<script src="//html5shim.googlecode.com/svn/trunk/html5.js"></script>
+<script type="text/javascript" src="/plugins/system/t3/base-bs3/js/respond.min.js"></script>
+<![endif]-->
+
+<!-- You can add Google Analytics here or use T3 Injection feature -->
+
+</head>
+
+<body style="background-image:url(/);" class="bodybg">
+
+ <div id="preloader"></div>
+
+ 
+    <div class="t3-wrapper fullwidth"> <!-- Need this wrapper for off-canvas menu. Remove if you don't use of-canvas -->
+
+	    
+	<!-- SPOTLIGHT 1 -->
+	<div class="top-header">
+	<div class="container">
+			<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-top-header  row">
+					<div class=" col-lg-6 col-md-6  col-sm-6 hidden-sm   col-xs-6 hidden-xs ">
+								<div class="t3-module module text-right " id="Mod177"><div class="module-inner"><div class="module-ct">
+
+<div class="custom text-right"  >
+	<p style="text-align: left;"><a href="http://www.cm-lisboa.pt" target="_blank" rel="noopener"><img style="vertical-align: middle;" src="/images/cmlLogo.jpg" alt="cmlLogo" width="215" height="28" /></a></p></div>
+</div></div></div>
+							</div>
+					<div class=" col-lg-6 col-md-6  col-sm-12 hidden-sm   col-xs-12 hidden-xs ">
+								<div class="t3-module module text-right " id="Mod172"><div class="module-inner"><div class="module-ct">
+
+<div class="custom text-right"  >
+	<p><span style="color: #ffffff;"><a style="color: #ffffff;" href="/index.php/pt/iniciar-sessao-teste" target="_self">Iniciar Sessão</a> | <a style="color: #ffffff;" href="/index.php/pt/registar" target="_self">Registar</a></span></p></div>
+</div></div></div>
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+	</div>
+	</div>
+	<!-- //SPOTLIGHT 1 -->
+
+   
+        
+<!-- MAIN NAVIGATION -->
+<nav id="t3-mainnav" class="wrap navbar navbar-default t3-mainnav">
+	<div class="container">
+
+		<!-- Brand and toggle get grouped for better mobile display -->
+		<div class="navbar-header">
+		
+											<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".t3-navbar-collapse">
+					<i class="fa fa-bars"></i>
+				</button>
+			
+			
+
+<div class="logo-image">
+	<a class="navbar-brand" href="https://lisboaaberta.cm-lisboa.pt/" title="LISBOA ABERTA">
+					<img class="logo-img img-responsive" src="/images/Lisboa_Aberta_Site.png" alt="LISBOA ABERTA" />
+						<span>LISBOA ABERTA</span>
+	</a>
+	<small class="site-slogan"></small>
+</div>
+
+
+			
+
+		</div>
+
+					<div class="t3-navbar-collapse navbar-collapse collapse"></div>
+		
+		<div class="t3-navbar navbar-collapse collapse pull-right">
+			<div  class="t3-megamenu animate slide"  data-duration="400" data-responsive="true">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="nav navbar-nav level0">
+<li itemprop='name'  data-id="920" data-level="1">
+<a itemprop='url' class=""  href="/index.php/pt/"   data-target="#">ENTRADA </a>
+
+</li>
+<li itemprop='name' class="dropdown mega" data-id="951" data-level="1">
+<span class=" dropdown-toggle separator"   data-target="#" data-toggle="dropdown"> DADOS<em class="caret"></em></span>
+
+<div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
+<div class="row">
+<div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
+<li itemprop='name'  data-id="919" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/dados/conjuntos-de-dados"   data-target="#">CONJUNTOS DE DADOS </a>
+
+</li>
+<li itemprop='name'  data-id="952" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/dados/organizacoes"   data-target="#">ORGANIZAÇÕES </a>
+
+</li>
+<li itemprop='name'  data-id="953" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/dados/grupos"   data-target="#">GRUPOS </a>
+
+</li>
+<li itemprop='name'  data-id="1000" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/dados/estatistica-publica"   data-target="#">ESTATÍSTICAS </a>
+
+</li>
+<li itemprop='name'  data-id="1007" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/dados/catalogo-de-dados-abertos"   data-target="#">Catálogo de Dados Abertos </a>
+
+</li>
+<li itemprop='name'  data-id="922" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/dados/estrategia-de-dados-abertos"   data-target="#">ESTRATÉGIA DE DADOS ABERTOS </a>
+
+</li>
+</ul>
+</div></div>
+</div>
+</div></div>
+</li>
+<li itemprop='name' class="dropdown mega" data-id="956" data-level="1">
+<span class=" dropdown-toggle separator"   data-target="#" data-toggle="dropdown"> ANALÍTICA<em class="caret"></em></span>
+
+<div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
+<div class="row">
+<div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
+<li itemprop='name'  data-id="923" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/analitica/dashboard-challenge"   data-target="#">DASHBOARD CHALLENGE </a>
+
+</li>
+<li itemprop='name'  data-id="957" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/analitica/dashboards-cgiul"   data-target="#">DASHBOARDS CGIUL </a>
+
+</li>
+<li itemprop='name'  data-id="1060" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/analitica/ucd-lab"   data-target="#">UCD Lab </a>
+
+</li>
+</ul>
+</div></div>
+</div>
+</div></div>
+</li>
+<li itemprop='name' class="current active" data-id="1082" data-level="1">
+<a itemprop='url' class=""  href="/index.php/pt/lisboa-inteligente"   data-target="#">Lisboa Inteligente </a>
+
+</li>
+<li itemprop='name' class="dropdown mega" data-id="1063" data-level="1">
+<span class=" dropdown-toggle separator"   data-target="#" data-toggle="dropdown"> LXDATALAB<em class="caret"></em></span>
+
+<div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
+<div class="row">
+<div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
+<li itemprop='name'  data-id="1071" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/lx-data-lab/apresentacao"   data-target="#">APRESENTAÇÃO </a>
+
+</li>
+<li itemprop='name'  data-id="1078" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/lx-data-lab/desafios"   data-target="#">DESAFIOS </a>
+
+</li>
+<li itemprop='name'  data-id="1074" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/lx-data-lab/parceiros"   data-target="#">PARCEIROS </a>
+
+</li>
+<li itemprop='name'  data-id="1073" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/lx-data-lab/inscricoes"   data-target="#">INSCRIÇÃO </a>
+
+</li>
+<li itemprop='name'  data-id="1087" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/lx-data-lab/resultados"   data-target="#">Resultados </a>
+
+</li>
+<li itemprop='name' class="dropdown-submenu mega" data-id="1088" data-level="2">
+<a itemprop='url' class=""  href="/index.php/pt/lx-data-lab/encontros"   data-target="#">Encontros </a>
+
+<div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
+<div class="row">
+<div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level2">
+<li itemprop='name'  data-id="1089" data-level="3">
+<a itemprop='url' class=""  href="/index.php/pt/lx-data-lab/encontros/1-encontro"   data-target="#">1º Encontro do LxDataLab </a>
+
+</li>
+<li itemprop='name'  data-id="1084" data-level="3">
+<a itemprop='url' class=""  href="/index.php/pt/lx-data-lab/encontros/2encontrolxdatalb"   data-target="#">2º Encontro do LxDataLab </a>
+
+</li>
+<li itemprop='name'  data-id="1101" data-level="3">
+<a itemprop='url' class=""  href="/index.php/pt/lx-data-lab/encontros/3-encontro-do-lxdatalab"   data-target="#">3º Encontro do LxDataLab </a>
+
+</li>
+</ul>
+</div></div>
+</div>
+</div></div>
+</li>
+</ul>
+</div></div>
+</div>
+</div></div>
+</li>
+<li itemprop='name'  data-id="925" data-level="1">
+<a itemprop='url' class=""  href="/index.php/pt/noticias"   data-target="#">NOTÍCIAS </a>
+
+</li>
+<li itemprop='name'  data-id="921" data-level="1">
+<a itemprop='url' class=""  href="/index.php/pt/contactos"   data-target="#">CONTACTOS </a>
+
+</li>
+<li itemprop='name' class="dropdown mega hidden-sm hidden-xs mega-align-center" data-id="651" data-level="1" data-class="hidden-sm hidden-xs" data-alignsub="center" data-xicon="fa fa-search">
+<span class=" dropdown-toggle separator"   data-target="#" data-toggle="dropdown"><span class="fa fa-search"></span> PROCURAR<em class="caret"></em></span>
+
+<div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
+<div class="row">
+<div class="col-xs-12 mega-col-module" data-width="12" data-position="156"><div class="mega-inner">
+<div class="t3-module module search-custom " id="Mod156"><div class="module-inner"><div class="module-ct"><div class="search search-custom">
+	<form action="/index.php/pt/lisboa-inteligente" method="post" class="form-inline">
+		<label for="mod-search-searchword" class="element-invisible">Pesquisa...</label> <input name="searchword" id="mod-search-searchword" maxlength="200"  class="inputbox search-query" type="search" placeholder="Pesquisa..." />		<input type="hidden" name="task" value="search" />
+		<input type="hidden" name="option" value="com_search" />
+		<input type="hidden" name="Itemid" value="1082" />
+	</form>
+</div>
+</div></div></div>
+</div></div>
+</div>
+</div></div>
+</li>
+</ul>
+</div>
+
+		</div>
+
+	</div>
+</nav>
+<!-- //MAIN NAVIGATION -->
+
+ 
+
+        
+
+
+        
+
+
+        
+<div id="t3-mainbody" class="no-container">
+    <div class="row">
+
+        <!-- MAIN CONTENT -->
+        <div id="t3-content" class="content col-xs-12">
+                            <div id="system-message-container">
+	</div>
+
+                        
+<div id="sp-page-builder" class="sp-page-builder  page-150">
+
+	
+	<div class="page-content">
+				<section id="section-id-1640603815924" class="sppb-section " ><div class="sppb-row-overlay"></div><div class="sppb-row-container"><div class="sppb-row sppb-align-center"><div class="sppb-col-md-12" id="column-wrap-id-1699266661715"><div id="column-id-1699266661715" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-1699266661737" class="clearfix" ><div class="sppb-addon sppb-addon-single-image sppb-text-center "><div class="sppb-addon-content"><div class="sppb-addon-single-image-container"><img class="sppb-img-responsive" src="/images/2024/05/07/lisboa-inteligente_horizontal_recortado.png" alt="Image" title=""></div></div></div></div><div id="sppb-addon-1699266661708" class="clearfix" ><div class="sppb-addon sppb-addon-text-block 0 sppb-text-center "><div class="sppb-addon-content"><section>
+<p style="text-align: center;"><span style="font-size: 12pt;">Eficácia, inovação e proatividade combinadas com a capacidade de antecipar as necessidades dos cidadãos, são alguns dos principais desafios de hoje de uma cidade que quer ser inteligente.&nbsp;&nbsp;Lisboa, como outras cidades do mundo, está a fazer o seu caminho para ser uma cidade inteligente.&nbsp;O <strong>Lisboa Inteligente</strong> é destinado a partilhar esse caminho.&nbsp;Conheça alguns dos nossos projetos mais relevantes - <a href="https://www.youtube.com/watch?v=43MYQdSUVdo" target="_blank" rel="noopener"><span style="color: #0000ff;">Ver vídeo</span>&nbsp;&nbsp;</a></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt;"><a href="https://www.youtube.com/watch?v=43MYQdSUVdo" target="_blank" rel="noopener"><em>Efficiency, innovation and proactivity combined with the ability to anticipate citizens' needs are some of today's main challenges for a city that wants to be smart.</em><em>Lisbon, like other cities around the world, is making its way towards being a smart city.&nbsp;</em></a><em><a href="https://www.youtube.com/watch?v=43MYQdSUVdo" target="_blank" rel="noopener"><strong>Lisboa Inteligente</strong> is designed to share that journey. Discover some of our most relevant projects -&nbsp;&nbsp;</a><a href="https://www.youtube.com/watch?v=43MYQdSUVdo" target="_blank" rel="noopener"><span style="color: #0000ff;">Watch the video</span></a></em><a href="https://www.youtube.com/watch?v=43MYQdSUVdo" target="_blank" rel="noopener"></a></span></p>
+<p style="text-align: center;"><span style="font-size: 10pt;"><em>For all other questions, please contact us through the email:</em> </span><strong><a href="mailto:lisboa.inteligente@cm-lisboa.pt">lisboa.inteligente@cm-lisboa.pt</a></strong></p>
+</section>
+<hr />
+<p>&nbsp;</p></div></div></div></div></div></div></div></div></section><section id="section-id-1494847035476" class="sppb-section " ><div class="sppb-row-overlay"></div><div class="sppb-row-container"><div class="sppb-row"><div class="sppb-col-md-12" id="column-wrap-id-1494493363858"><div id="column-id-1494493363858" class="sppb-column" ><div class="sppb-column-addons"><div id="sppb-addon-1698778567683" class="clearfix" ><div class="sppb-addon sppb-addon-text-block 0  "><h3 class="sppb-addon-title">PLATAFORMA DE GESTÃO INTELIGENTE DE LISBOA | LISBON INTELLIGENT MANAGEMENT PLATFORM</h3><div class="sppb-addon-content"><p style="text-align: justify;">A PGIL é a plataforma inteligente da cidade de Lisboa que integra diversos sistemas de informação dos serviços municipais e de entidades externas, capaz de receber, apresentar e tratar um grande volume de dados em tempo real. Para além de suportar processos de trabalho, esta plataforma integra ferramentas de analítica capazes de apoiar o processo de decisão da CML, desde o nível estratégico ao nível operacional. Esta plataforma é de acesso reservado aos utilizadores internos do munícipio de Lisboa.</p>
+<p style="text-align: justify;"><em><span style="font-size: 10pt;">PGIL is the city of Lisbon's intelligent platform that integrates several information systems from municipal services and external entities, capable of receiving, presenting and processing a large volume of data in real time.&nbsp;In addition to supporting work processes, this platform integrates analytical tools capable of supporting CML's decision-making process, from the strategic to the operational level. This platform is reserved for internal users of the municipality of Lisbon.</span></em></p></div></div></div><div id="sppb-addon-1699269216492" class="clearfix" ><div class="sppb-addon sppb-addon-text-block 0 sppb-text-left "><div class="sppb-addon-content"><p style="text-align: justify;">Em Lisboa, a segurança da população anda de mãos dadas com a inteligência urbana.</p>
+<p style="text-align: justify;">A Plataforma de Gestão Inteligente de Lisboa permite ao Serviço Municipal de Proteção Civil monitorizar a cidade em tempo real, gerir ocorrências diárias, planear e gerir grandes eventos e controlar os recursos no terreno.</p>
+<p style="text-align: justify;">Com recurso à tecnologia IoT e Big Data, é possível garantir a segurança da população, prevenindo riscos e assegurando uma resposta rápida e proactiva às situações.</p>
+<p style="text-align: justify;">Uma cidade inteligente é também uma cidade segura.<span data-ccp-props="{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559738&quot;:0,&quot;335559739&quot;:180,&quot;335559740&quot;:240}">&nbsp;&nbsp;</span><a href="https://www.lisboa.pt/temas/seguranca-e-prevencao/protecao-civil/entrada" target="_blank" rel="noopener"><span style="color: #0000ff;" data-contrast="none">Saiba mais</span><span data-ccp-props="{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559738&quot;:0,&quot;335559739&quot;:180,&quot;335559740&quot;:240}"></span></a></p>
+<p style="text-align: justify;"><em>In Lisbon, the safety of the population goes hand in hand with urban intelligence.</em></p>
+<p style="text-align: justify;"><em>Lisbon's Management and Intelligent Platform allows the Municipal Civil Protection Service to monitor the city in real time, manage daily occurrences, plan and manage major events and control the resources on the ground.</em></p>
+<p style="text-align: justify;"><em>Using IoT technology and Big Data, it is possible to ensure the safety of the population, preventing risks and ensuring a quick and proactive response to situations.</em></p>
+<p style="text-align: justify;"><em>A smart city is also a safe city.&nbsp;</em><a href="https://www.lisboa.pt/temas/seguranca-e-prevencao/protecao-civil/entrada" target="_blank" rel="noopener"><span style="font-size: 10pt;"><em><span style="color: #0000ff;">See more</span></em></span></a></p></div></div></div><div id="section-id-1494493363869" class="sppb-section " ><div class="sppb-row-overlay"></div><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-4" id="column-wrap-id-1494493363870"><div id="column-id-1494493363870" class="sppb-column " ><div class="sppb-column-addons"><div id="sppb-addon-1640106482271" class=" sppb-wow fadeInLeft clearfix"  data-sppb-wow-duration="700ms" data-sppb-wow-delay="300ms" ><div class="sppb-addon sppb-addon-feature sppb-text-center "><div class="sppb-addon-content"><span style="display:inline-block;;"><img class="sppb-img-responsive" src="/images/imagem-3.png" alt=""></span><div class="sppb-addon-text"></div></div></div></div></div></div></div><div class="sppb-col-md-4" id="column-wrap-id-1494493363873"><div id="column-id-1494493363873" class="sppb-column " ><div class="sppb-column-addons"><div id="sppb-addon-1494847119443" class=" sppb-wow fadeInLeft clearfix"  data-sppb-wow-duration="700ms" data-sppb-wow-delay="150ms" ><div class="sppb-addon sppb-addon-feature sppb-text-center "><div class="sppb-addon-content"><span style="display:inline-block;;"><img class="sppb-img-responsive" src="/images/2024/11/05/sensores_inund4.png" alt=""></span><div class="sppb-addon-text"></div></div></div></div></div></div></div><div class="sppb-col-md-4" id="column-wrap-id-1494493363874"><div id="column-id-1494493363874" class="sppb-column " ><div class="sppb-column-addons"><div id="sppb-addon-1640104858055" class=" sppb-wow fadeInLeft clearfix"  data-sppb-wow-duration="700ms" ><div class="sppb-addon sppb-addon-feature sppb-text-center "><div class="sppb-addon-content"><span style="display:inline-block;;"><img class="sppb-img-responsive" src="/images/2024/11/06/smpc3b.jpg" alt=""></span><div class="sppb-addon-text"></div></div></div></div></div></div></div></div></div></div><div id="section-id-1730828414212" class="sppb-section " ><div class="sppb-row-overlay"></div><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-4" id="column-wrap-id-1730828414213"><div id="column-id-1730828414213" class="sppb-column " ><div class="sppb-column-addons"><div id="sppb-addon-1730828414214" class=" sppb-wow fadeInLeft clearfix"  data-sppb-wow-duration="700ms" data-sppb-wow-delay="300ms" ><div class="sppb-addon sppb-addon-feature sppb-text-center "><div class="sppb-addon-content"><span style="display:inline-block;;"><img class="sppb-img-responsive" src="/images/2023/11/02/dasboard_pgil_imagem1-1.jpg" alt=""></span><a href="/images/2023/11/02/dasboard_pgil_imagem1-1.jpg"><h3 class="sppb-feature-box-title" style="color:rgba(74, 74, 74, 1);font-size:18px;line-height:18px;font-weight:700;">Gestão de Operações</h3></a><div class="sppb-addon-text"><p style="text-align: justify;">Gestão de operações, área onde polícia municipal, regimento de sapadores bombeiros e proteção civil municipal gerem as ocorrências de emergência, permitindo uma operação coordenada e uma resposta mais eficaz.</p>
+<p style="text-align: justify;"><span style="font-size: 10pt;"><em>Operations management, an area where the municipal police, fire brigade regiment and municipal civil protection manage emergency occurrences, allowing for a coordinated operation and a more effective response.</em></span></p></div></div></div></div></div></div></div><div class="sppb-col-md-4" id="column-wrap-id-1730828414215"><div id="column-id-1730828414215" class="sppb-column " ><div class="sppb-column-addons"><div id="sppb-addon-1730828414216" class=" sppb-wow fadeInLeft clearfix"  data-sppb-wow-duration="700ms" data-sppb-wow-delay="150ms" ><div class="sppb-addon sppb-addon-feature sppb-text-center "><div class="sppb-addon-content"><span style="display:inline-block;;"><img class="sppb-img-responsive" src="/images/2023/11/02/dasboard_pgil_imagem2-1.jpg" alt=""></span><a href="/images/2023/11/02/dasboard_pgil_imagem2-1.jpg"><h3 class="sppb-feature-box-title" style="color:rgba(74, 74, 74, 1);font-size:18px;line-height:18px;font-weight:700;">Monitorização de Eventos</h3></a><div class="sppb-addon-text"><p style="text-align: justify;">Este dashboard de monitorização de eventos permite aos gestores da cidade documentar, mapear e conhecer tudo o que acontece na área, seja o número de dispositivos moveis, as ocorrências de emergência ou mesmo o volume de tráfego.</p>
+<p style="text-align: justify;"><em><span style="font-size: 10pt;">This event monitoring dashboard allows city managers to document, map and know everything that happens in the area, be it the number of mobile devices, emergency occurrences or even the volume of traffic.</span></em></p></div></div></div></div></div></div></div><div class="sppb-col-md-4" id="column-wrap-id-1730828414217"><div id="column-id-1730828414217" class="sppb-column " ><div class="sppb-column-addons"><div id="sppb-addon-1730828414218" class=" sppb-wow fadeInLeft clearfix"  data-sppb-wow-duration="700ms" ><div class="sppb-addon sppb-addon-feature sppb-text-center "><div class="sppb-addon-content"><span style="display:inline-block;;"><img class="sppb-img-responsive" src="/images/2023/11/02/dasboard_pgil_imagem3-2.jpg" alt=""></span><a href="/images/2023/11/02/dasboard_pgil_imagem3-2.jpg"><h3 class="sppb-feature-box-title" style="color:rgba(74, 74, 74, 1);font-size:18px;line-height:18px;font-weight:700;">Monitorização de Movimentos Pendulares</h3></a><div class="sppb-addon-text"><p style="text-align: justify;">Os dados das operadoras de comunicações permitem monitorizar os fluxos de entradas e saídas na cidade, assim como perceber as movimentações e as áreas mais densamente ocupadas. Os dados sobre roaming dão-nos informação sobre os estrangeiros na cidade, permitindo conhecer a heterogeneidade na cidade.</p>
+<p style="text-align: justify;"><em><span style="font-size: 10pt;">The data from the communications operators makes it possible to monitor the flows of entries and exits in the city, as well as to understand the movements and the most densely occupied areas. Roaming data gives us information about foreigners in the city, allowing us to know the heterogeneity in the city.</span></em></p></div></div></div></div></div></div></div></div></div></div><div id="sppb-addon-1730827800700" class="clearfix" ><div class="sppb-addon sppb-addon-text-block 0 sppb-text-left "><h3 class="sppb-addon-title">LxDataLab</h3><div class="sppb-addon-content"><p style="text-align: justify;"><span data-contrast="none"><span data-ccp-parastyle="Normal (Web)">O Laboratório de Dados Urbanos de Lisboa resulta do estabelecimento de parcerias entre o município de Lisboa e diversas instituições do ensino superior e investigação científica. Tem por objetivo fomentar e possibilitar a utilização dos dados gerados na cidade de Lisboa para </span><span data-ccp-parastyle="Normal (Web)">criar</span><span data-ccp-parastyle="Normal (Web)"> soluções de analítica capazes de resolver problemas reais e melhorar os serviços prestados ao cidadão e a eficiência dos serviços </span><span data-ccp-parastyle="Normal (Web)">municipais</span><span data-ccp-parastyle="Normal (Web)">.&nbsp;&nbsp;</span></span><span data-ccp-props="{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559738&quot;:0,&quot;335559739&quot;:180,&quot;335559740&quot;:240}"></span><span data-contrast="none"><span data-ccp-parastyle="Normal (Web)">Desde a sua criação, em 2019 foram já assinados 20 Protocolos de Colaboração entre a Câmara Municipal de Lisboa e diferentes instituições. Mais de 200 investigadores e alunos universitários participaram nos mais de 30 desafios que foram lançados.</span></span><span data-ccp-props="{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559738&quot;:0,&quot;335559739&quot;:180,&quot;335559740&quot;:240}">&nbsp;&nbsp;</span><a href="/index.php/pt/lx-data-lab/resultados" target="_blank"><span style="color: #0000ff;" data-contrast="none">Saiba mais</span><span data-ccp-props="{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559738&quot;:0,&quot;335559739&quot;:180,&quot;335559740&quot;:240}"></span></a></p>
+<p style="text-align: justify;"><em style="font-size: 10pt;">Lisbon Urban Data Lab is the result of partnerships between the municipality of Lisbon and various higher education and scientific research institutions. Its aim is to promote and enable the use of data generated in the city of Lisbon to create analytical solutions capable of solving real problems and improving the services provided to citizens and the efficiency of municipal services.&nbsp;</em><span style="font-size: 10pt;"><em>Since its creation, in 2019, 19 Collaboration Protocols have been signed between Lisbon City Council and different institutions. Over 170 researchers and university students have taken part in more than 30 challenges that have been launched.&nbsp;</em></span><a href="/index.php/pt/lx-data-lab/resultados" target="_blank" rel="noopener"><span style="font-size: 10pt;"><em><span style="color: #0000ff;">See more</span><br /></em></span></a></p></div></div></div><div id="sppb-addon-1698940586583" class="clearfix" ><div class="sppb-addon sppb-addon-text-block 0  "><h3 class="sppb-addon-title">APP LISBOA.24</h3><div class="sppb-addon-content"><p>A app que dá aos munícipes informações úteis e em tempo real sobre a cidade de Lisboa,&nbsp;na sua maioria proveniente da Plataforma de Gestão Inteligente Lisboa.</p>
+<p><span style="font-size: 10pt;"><em>The app that gives useful, real-time information about the city of Lisbon to the citizens,&nbsp;most of which comes from the Lisboa Intelligent Management Platform.</em></span></p></div></div></div><div id="section-id-1698939250039" class="sppb-section " ><div class="sppb-row-overlay"></div><div class="sppb-container-inner"><div class="sppb-row"><div class="sppb-col-md-4" id="column-wrap-id-1698939250040"><div id="column-id-1698939250040" class="sppb-column " ><div class="sppb-column-addons"><div id="sppb-addon-1698939250041" class=" sppb-wow fadeInLeft clearfix"  data-sppb-wow-duration="700ms" data-sppb-wow-delay="300ms" ><div class="sppb-addon sppb-addon-feature sppb-text-center "><div class="sppb-addon-content"><span style="display:inline-block;;"><img class="sppb-img-responsive" src="/images/2023/11/02/app_lisboa24_conteudos.jpg" alt=""></span><a href="/images/2023/11/02/app_lisboa24_conteudos.jpg"><h3 class="sppb-feature-box-title" style="color:rgba(74, 74, 74, 1);font-size:18px;line-height:18px;font-weight:700;">Conteúdos disponíveis</h3></a><div class="sppb-addon-text"><p style="text-align: justify;"><span data-contrast="auto"><span data-ccp-parastyle="Normal (Web)">Ocorrências de emergência, condicionamentos de trânsito, avisos à população, estacionamento e bicicletas</span><span data-ccp-parastyle="Normal (Web)"> partilhadas.</span></span><span data-ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559739&quot;:120,&quot;335559740&quot;:240}"></span></p>
+<p style="text-align: justify;"><span style="font-size: 10pt;"><em>Emergency events, traffic restrictions, information for the population, car parking and bike sharing.&nbsp;</em></span></p></div></div></div></div></div></div></div><div class="sppb-col-md-4" id="column-wrap-id-1698939250044"><div id="column-id-1698939250044" class="sppb-column " ><div class="sppb-column-addons"><div id="sppb-addon-1698939250045" class=" sppb-wow fadeInLeft clearfix"  data-sppb-wow-duration="700ms" data-sppb-wow-delay="150ms" ><div class="sppb-addon sppb-addon-feature sppb-text-center "><div class="sppb-addon-content"><span style="display:inline-block;;"><img class="sppb-img-responsive" src="/images/2023/11/02/app_lisboa24_filtros.jpg" alt=""></span><a href="/images/2023/11/02/app_lisboa24_filtros.jpg"><h3 class="sppb-feature-box-title" style="color:rgba(74, 74, 74, 1);font-size:18px;line-height:18px;font-weight:700;">Filtros de mapa</h3></a><div class="sppb-addon-text"><p style="text-align: justify;">Os filtros permitem personalizar e parametrizar a informação que o utilizador vê no ecrã.</p>
+<p style="text-align: justify;"><span style="font-size: 10pt;"><em>Filters allow you to customize and parameterize the information that the user sees on the screen.</em></span></p></div></div></div></div></div></div></div><div class="sppb-col-md-4" id="column-wrap-id-1698939250048"><div id="column-id-1698939250048" class="sppb-column " ><div class="sppb-column-addons"><div id="sppb-addon-1698939250049" class=" sppb-wow fadeInLeft clearfix"  data-sppb-wow-duration="700ms" ><div class="sppb-addon sppb-addon-feature sppb-text-center "><div class="sppb-addon-content"><span style="display:inline-block;;"><img class="sppb-img-responsive" src="/images/2023/11/02/app_lisboa24_diretorios.jpg" alt=""></span><a href="/images/2023/11/02/app_lisboa24_diretorios.jpg"><h3 class="sppb-feature-box-title" style="color:rgba(74, 74, 74, 1);font-size:18px;line-height:18px;font-weight:700;">Diretórios de temas</h3></a><div class="sppb-addon-text"><p style="text-align: justify;">Na área dos diretórios é possivel consultar toda a informação em lista, nos locais favoritos e perto do utilizador.</p>
+<p style="text-align: justify;"><span style="font-size: 10pt;"><em>In Directories area is possible to consult all the information in a list, in favorite places and close to the user.</em></span></p></div></div></div></div></div></div></div></div></div></div><div id="sppb-addon-1698940586586" class="clearfix" ><div class="sppb-addon sppb-addon-text-block 0  "><h3 class="sppb-addon-title">PROJETOS EUROPEUS - UCD LAB</h3><div class="sppb-addon-content"><div id="sppb-addon-1640603403130" class="clearfix">
+<div class="sppb-addon sppb-addon-text-block 0  ">
+<div class="sppb-addon-content">
+<p>O Projeto Urban Co-Creation Data Lab teve por objetivo criar instrumentos para apoiar a tomada de decisão do município, de forma a prestar serviços de elevada&nbsp;qualidade&nbsp;aos cidadãos nas áreas de segurança, emergência, gestão operacional e planeamento. <a href="/index.php/pt/analitica/ucd-lab" target="_blank" rel="noopener"><span style="color: #0000ff;">Saiba mais</span>&nbsp;</a></p>
+<p><span style="font-size: 10pt;"><em>The Urban Co-Creation Data Lab Project aimed to create instruments to support the municipality's decision-making, in order to provide high-quality services to citizens in the areas of security, emergency, operational management and planning.&nbsp;</em></span><span style="color: #0000ff;"><a style="color: #0000ff;" href="/index.php/pt/analitica/ucd-lab" target="_blank"><em>See more</em></a></span></p>
+</div>
+</div>
+</div>
+<div id="sppb-addon-1640602495638" class="clearfix">
+<div class="sppb-addon sppb-addon-text-block 0  ">
+<div class="sppb-addon-content">
+<p><em>&nbsp;</em></p>
+</div>
+</div>
+</div></div></div></div></div></div></div></div></div></section>			</div>
+</div>
+
+        </div>
+        <!-- //MAIN CONTENT -->
+
+    </div>
+</div>
+
+
+
+        
+<!-- FOOTER -->
+<footer id="t3-footer" class="wrap t3-footer">
+
+    
+
+    <div class="t3-copyright">
+    <div class="container">
+        <div class="row">
+                            <div class="col-md-8 col-sm-8 col-xs-12 copyright ">
+                    
+
+<div class="custom"  >
+	<p>LISBOA ABERTA - 2018 - powered by <a href="http://www.novaims.unl.pt" target="_blank" rel="noopener">NOVA IMS</a></p></div>
+
+                </div>
+                                        <div class="col-md-4 col-sm-4 col-xs-12">
+                <ul class="nav nav-pills nav-stacked menu">
+<li class="item-1079"><a href="/index.php/pt/termos-e-condicoes-lxdatalab" class="">Termos LxDataLab</a></li><li class="item-958"><a href="/index.php/pt/politica-de-privacidade" class="">Política Privacidade</a></li><li class="item-1061"><a href="/index.php/pt/politica-de-cookies" class="">Política Cookies</a></li><li class="item-959"><a href="/index.php/pt/acessibilidade" class="">Acessibilidade</a></li><li class="item-623"><a href="/index.php/pt/faqs" class="">FAQs</a></li></ul>
+
+                </div>
+                    </div>
+    </div>
+</div>
+
+</footer>
+<!-- //FOOTER -->
+
+<div id="back-to-top" class="back-to-top">
+    <i class="fa fa-angle-up fa-2x"></i>
+</div>
+
+
+    </div>
+
+<script type="text/javascript">/*joomlatools job scheduler*/
+!function(){function e(e,t,n,o){try{o=new(this.XMLHttpRequest||ActiveXObject)("MSXML2.XMLHTTP.3.0"),o.open("POST",e,1),o.setRequestHeader("X-Requested-With","XMLHttpRequest"),o.setRequestHeader("Content-type","application/x-www-form-urlencoded"),o.onreadystatechange=function(){o.readyState>3&&t&&t(o.responseText,o)},o.send(n)}catch(c){}}function t(n){e(n,function(e,o){try{if(200==o.status){var c=JSON.parse(e)
+"object"==typeof c&&c["continue"]&&setTimeout(function(){t(n)},1e3)}}catch(u){}})}t("https://lisboaaberta.cm-lisboa.pt/index.php?option=com_joomlatools&controller=scheduler")}()</script></body>
+
+</html>

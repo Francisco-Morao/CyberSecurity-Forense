@@ -1,0 +1,116 @@
+2025-09-23 01:45:24.640 [info] [main] Log level: Info
+2025-09-23 01:45:24.640 [info] [main] Validating found git in: "git"
+2025-09-23 01:45:24.640 [info] [main] Using git "2.43.0" from "git"
+2025-09-23 01:45:24.640 [info] [Model][doInitialScan] Initial repository scan started
+2025-09-23 01:45:24.640 [info] > git rev-parse --show-toplevel [37ms]
+2025-09-23 01:45:24.640 [info] > git rev-parse --show-toplevel [14ms]
+2025-09-23 01:45:24.710 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [81ms]
+2025-09-23 01:45:24.727 [info] [Model][openRepository] Opened repository (path): /home/johhnymusk/Documents/ZYRA/resources/HideFiles
+2025-09-23 01:45:24.727 [info] [Model][openRepository] Opened repository (real path): /home/johhnymusk/Documents/ZYRA/resources/HideFiles
+2025-09-23 01:45:24.727 [info] [Model][openRepository] Opened repository (kind): repository
+2025-09-23 01:45:24.731 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (1), unsafe repositories (0)
+2025-09-23 01:45:24.747 [info] > git rev-parse --show-toplevel [3ms]
+2025-09-23 01:45:24.747 [info] > git config --get commit.template [10ms]
+2025-09-23 01:45:24.797 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-09-23 01:45:24.809 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/resources/HideFiles/.git/refs/remotes/origin/main'
+2025-09-23 01:45:24.849 [info] > git rev-parse refs/remotes/origin/main [39ms]
+2025-09-23 01:45:24.867 [info] > git status -z -uall [12ms]
+2025-09-23 01:45:24.869 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2025-09-23 01:45:24.902 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [12ms]
+2025-09-23 01:45:24.910 [info] > git config --get commit.template [8ms]
+2025-09-23 01:45:24.912 [info] > git config --get --local branch.main.vscode-merge-base [5ms]
+2025-09-23 01:45:24.912 [warning] [Git][config] git config failed: Failed to execute git
+2025-09-23 01:45:24.921 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-09-23 01:45:24.921 [info] > git reflog main --grep-reflog=branch: Created from *. [5ms]
+2025-09-23 01:45:24.937 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/resources/HideFiles/.git/refs/remotes/origin/main'
+2025-09-23 01:45:24.941 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [17ms]
+2025-09-23 01:45:24.989 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [34ms]
+2025-09-23 01:45:25.016 [info] > git rev-parse refs/remotes/origin/main [79ms]
+2025-09-23 01:45:25.049 [info] > git status -z -uall [15ms]
+2025-09-23 01:45:25.051 [info] > git config --add --local branch.main.vscode-merge-base origin/main [35ms]
+2025-09-23 01:45:25.054 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms] (cancelled)
+2025-09-23 01:45:25.056 [info] > git rev-parse --show-toplevel [68ms]
+2025-09-23 01:45:25.076 [info] > git config --get commit.template [6ms]
+2025-09-23 01:45:25.082 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-09-23 01:45:25.087 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/resources/HideFiles/.git/refs/remotes/origin/main'
+2025-09-23 01:45:25.094 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-09-23 01:45:25.108 [info] > git status -z -uall [10ms]
+2025-09-23 01:45:25.110 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-09-23 01:45:25.131 [info] > git merge-base refs/heads/main refs/remotes/origin/main [14ms]
+2025-09-23 01:45:25.141 [info] > git merge-base refs/heads/main refs/remotes/origin/main [11ms]
+2025-09-23 01:45:25.165 [info] > git diff --name-status -z --diff-filter=ADMR 37be2f4f269382a2fdeebe0f03c561547dda0598...refs/remotes/origin/main [3ms]
+2025-09-23 01:45:25.167 [info] > git diff --name-status -z --diff-filter=ADMR 37be2f4f269382a2fdeebe0f03c561547dda0598...refs/remotes/origin/main [28ms]
+2025-09-23 01:45:25.350 [info] > git check-ignore -v -z --stdin [1ms]
+2025-09-23 01:45:26.141 [info] > git config --get commit.template [3ms]
+2025-09-23 01:45:26.142 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-09-23 01:45:26.144 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/resources/HideFiles/.git/refs/remotes/origin/main'
+2025-09-23 01:45:26.145 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-09-23 01:45:26.150 [info] > git status -z -uall [3ms]
+2025-09-23 01:45:26.151 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-09-23 01:45:33.396 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-23 01:45:34.780 [info] > git show --textconv :converter.py [11ms]
+2025-09-23 01:45:34.784 [info] > git ls-files --stage -- converter.py [5ms]
+2025-09-23 01:45:34.796 [info] > git cat-file -s cf4b901e5340a15d3cea1bdf514c40df2060cba4 [5ms]
+2025-09-23 01:45:35.636 [info] > git show --textconv :create_wordlist.sh [5ms]
+2025-09-23 01:45:35.640 [info] > git ls-files --stage -- create_wordlist.sh [4ms]
+2025-09-23 01:45:35.649 [info] > git cat-file -s 2351fb2bcb1bbe4909efcd29c25fcc205d025822 [4ms]
+2025-09-23 01:45:36.392 [info] > git show --textconv :create_zip.sh [4ms]
+2025-09-23 01:45:36.393 [info] > git ls-files --stage -- create_zip.sh [2ms]
+2025-09-23 01:45:36.398 [info] > git cat-file -s 905e7949b240f868ff1a1eed7c4e4d3f1efcabac [2ms]
+2025-09-23 01:45:37.106 [info] > git show --textconv :createChunks.py [4ms]
+2025-09-23 01:45:37.108 [info] > git ls-files --stage -- createChunks.py [2ms]
+2025-09-23 01:45:37.115 [info] > git cat-file -s 4262e5a387d137284ed698908a38d5b6b064190e [2ms]
+2025-09-23 01:45:37.803 [info] > git show --textconv :hide_base64.sh [13ms]
+2025-09-23 01:45:37.803 [info] > git ls-files --stage -- hide_base64.sh [1ms]
+2025-09-23 01:45:37.811 [info] > git cat-file -s 27e019c4ed3d092e5f915d00675212d8cd0d4d8a [5ms]
+2025-09-23 01:45:38.685 [info] > git show --textconv :encode_file.py [3ms]
+2025-09-23 01:45:38.688 [info] > git ls-files --stage -- encode_file.py [3ms]
+2025-09-23 01:45:38.698 [info] > git cat-file -s 04b33b4549e30f844301ea5a1f96b7473e1f59d6 [3ms]
+2025-09-23 01:45:39.535 [info] > git show --textconv :hide_file.py [3ms]
+2025-09-23 01:45:39.537 [info] > git ls-files --stage -- hide_file.py [2ms]
+2025-09-23 01:45:39.542 [info] > git cat-file -s 2fe9e48420eba272a19d5ccfe33d65efb7f38603 [3ms]
+2025-09-23 01:45:40.435 [info] > git show --textconv :hide_in_comments.sh [5ms]
+2025-09-23 01:45:40.438 [info] > git ls-files --stage -- hide_in_comments.sh [3ms]
+2025-09-23 01:45:40.444 [info] > git cat-file -s ab6d5dd3612e7c13dce42d69d6f7f64cdb7b0ef7 [3ms]
+2025-09-23 01:45:42.182 [info] > git show --textconv :lsb.py [8ms]
+2025-09-23 01:45:42.184 [info] > git ls-files --stage -- lsb.py [4ms]
+2025-09-23 01:45:42.194 [info] > git cat-file -s ab176aff13de57504e0a46efc3f1c0ad59ada2ce [4ms]
+2025-09-23 01:45:42.954 [info] > git show --textconv :pdf_to_png.sh [10ms]
+2025-09-23 01:45:42.956 [info] > git ls-files --stage -- pdf_to_png.sh [4ms]
+2025-09-23 01:45:42.962 [info] > git cat-file -s 8b1ef35e3ed0f3e4a08afec068bea0e092330698 [2ms]
+2025-09-23 01:45:43.667 [info] > git show --textconv :wav_hider.py [5ms]
+2025-09-23 01:45:43.669 [info] > git ls-files --stage -- wav_hider.py [2ms]
+2025-09-23 01:45:43.676 [info] > git cat-file -s afebda73f31d52dc70f620261b02d5cd69f945ae [4ms]
+2025-09-23 01:45:44.454 [info] > git show --textconv :wordlist_generator.py [4ms]
+2025-09-23 01:45:44.457 [info] > git ls-files --stage -- wordlist_generator.py [2ms]
+2025-09-23 01:45:44.463 [info] > git cat-file -s a267fd08a64da0d7d0910c4bebe09617ff381aea [2ms]
+2025-09-23 01:49:57.882 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-23 01:51:18.886 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-23 01:56:39.248 [info] > git rev-parse --show-toplevel [5ms]
+2025-09-23 01:56:39.270 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [10ms]
+2025-09-23 01:56:39.350 [info] [Model][openRepository] Opened repository (path): /home/johhnymusk/Documents/ZYRA
+2025-09-23 01:56:39.351 [info] [Model][openRepository] Opened repository (real path): /home/johhnymusk/Documents/ZYRA
+2025-09-23 01:56:39.351 [info] [Model][openRepository] Opened repository (kind): repository
+2025-09-23 01:56:39.383 [info] > git config --get commit.template [11ms]
+2025-09-23 01:56:39.422 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [14ms]
+2025-09-23 01:56:39.434 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/.git/refs/remotes/origin/main'
+2025-09-23 01:56:39.436 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-09-23 01:56:39.461 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2025-09-23 01:56:39.480 [info] > git status -z -uall [40ms]
+2025-09-23 01:56:39.525 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [21ms]
+2025-09-23 01:56:39.547 [info] > git config --get --local branch.main.vscode-merge-base [9ms]
+2025-09-23 01:56:39.552 [info] > git config --get commit.template [28ms]
+2025-09-23 01:56:39.557 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [6ms]
+2025-09-23 01:56:39.561 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-09-23 01:56:39.564 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/.git/refs/remotes/origin/main'
+2025-09-23 01:56:39.564 [info] > git merge-base refs/heads/main refs/remotes/origin/main [3ms]
+2025-09-23 01:56:39.568 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-09-23 01:56:39.582 [info] > git diff --name-status -z --diff-filter=ADMR a928a020b16a6fa946189cd172edd8e7e12e4c3c...refs/remotes/origin/main [14ms]
+2025-09-23 01:56:39.606 [info] > git status -z -uall [36ms]
+2025-09-23 01:56:39.606 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [33ms]
+2025-09-23 01:56:40.082 [info] > git check-ignore -v -z --stdin [13ms]
+2025-09-23 01:58:01.353 [warning] [Git][getHEAD] Failed to parse HEAD file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/resources/HideFiles/.git/HEAD'
+2025-09-23 01:58:01.375 [warning] [Git][getRemotes] Error: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/resources/HideFiles/.git/config'
+2025-09-23 01:58:01.398 [warning] [Git][getHEAD] Failed to parse HEAD file: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/resources/HideFiles/.git/HEAD'
+2025-09-23 01:58:01.408 [warning] [Git][getRemotes] Error: ENOENT: no such file or directory, open '/home/johhnymusk/Documents/ZYRA/resources/HideFiles/.git/config'
+2025-09-23 01:58:01.994 [info] > git check-ignore -v -z --stdin [2ms]

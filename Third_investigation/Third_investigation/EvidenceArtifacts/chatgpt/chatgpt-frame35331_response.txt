@@ -1,0 +1,25 @@
+Got it! Here's a more concise version:
+
+---
+
+**Subject**: **Immediate Action Required: Credential Revocation & Token Update**
+
+Dear Team,
+
+We’ve identified a security incident impacting certain machines within the company. To address this, please take the following steps immediately:
+
+1. **Revoke credentials** on affected systems.
+2. **Update the tokens** as per the attached instructions.
+
+Please ensure these actions are completed as soon as possible to mitigate any risks. Should you have any questions, reach out to me or the IT support team.
+
+Thank you for your prompt attention.
+
+Best regards,  
+[Your Name]  
+CISO, MEMEL Company
+
+---
+
+This one is more to the point but still formal. Let me know if you want any adjustments!
+

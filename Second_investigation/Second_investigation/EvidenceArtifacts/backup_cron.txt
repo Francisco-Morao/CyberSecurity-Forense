@@ -1,0 +1,6 @@
+2025-09-23T00:10:02.013942+00:00 johnnymusk CRON[23244]: (johhnymusk) CMD (sh ~/backups/backup.sh)
+2025-09-23T00:20:01.836349+00:00 johnnymusk CRON[23537]: (johhnymusk) CMD (sh ~/backups/backup.sh)
+2025-09-23T00:30:01.555675+00:00 johnnymusk CRON[24781]: (johhnymusk) CMD (sh ~/backups/backup.sh)
+2025-09-23T00:40:01.295991+00:00 johnnymusk CRON[25419]: (johhnymusk) CMD (sh ~/backups/backup.sh)
+2025-09-23T00:50:01.130678+00:00 johnnymusk CRON[26213]: (johhnymusk) CMD (sh ~/backups/backup.sh)
+2025-09-23T01:00:01.119597+00:00 johnnymusk CRON[27266]: (johhnymusk) CMD (sh ~/backups/backup.sh)
